@@ -36,6 +36,7 @@ create index if not exists leads_ip_hash_idx on public.leads (ip_hash, created_a
 alter table public.leads enable row level security;
 alter table public.leads force row level security;
 revoke all on public.leads from anon, authenticated;
+grant select, insert, update, delete on public.leads to service_role;
 
 -- Vista para exportar (CSV desde Table Editor o SQL Editor → Download CSV)
 create or replace view public.leads_export
@@ -46,3 +47,4 @@ select created_at, nombre, email, whatsapp, estado, marketing_opt_in,
 from public.leads
 order by created_at desc;
 revoke all on public.leads_export from anon, authenticated;
+grant select on public.leads_export to service_role;

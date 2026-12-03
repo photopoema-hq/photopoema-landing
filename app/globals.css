@@ -36,7 +36,7 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid 
 .filete { display: block; width: 100%; height: 3px; border-radius: 3px; background: var(--grad); }
 
 h1.titular { font-weight: 700; font-size: clamp(28px, 7.4vw, 40px); line-height: 1.12; letter-spacing: -0.02em; margin: 6px 0 14px; }
-.frase { font-family: inherit; font-weight: 300; font-style: normal; font-size: clamp(15px, 4.2vw, 21px); line-height: 1.5; color: var(--texto-suave); margin: 0 0 6px; }
+.frase { font-family: inherit; font-weight: 300; font-style: normal; font-size: clamp(13px, 4.1vw, 21px); line-height: 1.5; color: var(--texto-suave); margin: 0 0 6px; }
 .frase span { display: block; white-space: nowrap; } /* Montserrat Light, 2 renglones fijos */
 .invita { font-size: 15px; color: var(--texto-suave); margin: 4px 0 26px; font-weight: 500; }
 

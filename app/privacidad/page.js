@@ -26,7 +26,7 @@ export default function Privacidad() {
           <tr><td>Nombre</td><td>Sí</td></tr>
           <tr><td>Correo electrónico</td><td>Sí</td></tr>
           <tr><td>WhatsApp (número de celular)</td><td>No, es opcional</td></tr>
-          <tr><td>Datos técnicos: de qué página o red llegaste (parámetros UTM y página de origen), tipo de navegador y una huella cifrada de tu dirección IP para evitar abusos</td><td>Se obtienen automáticamente</td></tr>
+          <tr><td>Datos técnicos: de qué página o red llegaste (parámetros UTM y página de origen), tipo de navegador y una huella cifrada (hash con sal) de tu dirección IP para evitar abusos, que se borra automáticamente a los 30 días</td><td>Se obtienen automáticamente</td></tr>
         </tbody>
       </table>
       <p>No te pedimos datos personales sensibles.</p>

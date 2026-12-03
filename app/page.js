@@ -5,12 +5,13 @@ import Redes from "./Redes";
 export default function Home() {
   return (
     <>
-      <div className="luz" aria-hidden="true"><span className="l1" /><span className="l2" /><span className="l3" /></div>
       <main className="wrap">
         <header className="marca">
           <Pluma />
-          <p className="wordmark entra d1">photopoema</p>
-          <span className="filete entra d1" aria-hidden="true" />
+          <div className="nombre-marca entra d1">
+            <p className="wordmark">photopoema</p>
+            <span className="filete" aria-hidden="true" />
+          </div>
         </header>
 
         <h1 className="titular entra d2">hay recuerdos que merecen un poema.</h1>
@@ -26,9 +27,8 @@ export default function Home() {
         </div>
 
         <footer className="pie entra d4">
-          <p className="lema">Mirar, escribir, guardar.</p>
           <p>
-            photopoema es una marca operada por Vladimir Alcides Diana Zavala, persona física con actividad empresarial.
+            © photopoema
             <br />
             <a href="/privacidad">Aviso de privacidad</a> · Contacto: <a href="mailto:info@photopoema.com">info@photopoema.com</a>
           </p>

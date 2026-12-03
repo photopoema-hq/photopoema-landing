@@ -26,7 +26,7 @@ export const metadata = {
     images: [{ url: "/og.png", width: 1200, height: 630, alt: "photopoema · próximamente" }],
   },
   twitter: { card: "summary_large_image", title: TITLE, description: DESC, images: ["/og.png"] },
-  icons: { icon: [{ url: "/icon.svg", type: "image/svg+xml" }, { url: "/favicon-32.png", sizes: "32x32" }], apple: "/apple-icon.png" },
+  icons: { icon: [{ url: "/favicon-32.png", sizes: "32x32" }, { url: "/icon-192.png", sizes: "192x192" }], apple: "/apple-icon.png" },
 };
 
 export const viewport = { themeColor: "#F4F0E6", width: "device-width", initialScale: 1 };

@@ -152,7 +152,7 @@ export default function Formulario() {
       </button>
 
       <p className="aviso-corto" id="aviso-corto">
-        Responsable: Vladimir Alcides Diana Zavala (photopoema). Usamos tu nombre, correo y, si lo das, tu WhatsApp para avisarte del lanzamiento. Puedes darte de baja cuando quieras desde cualquier correo o en info@photopoema.com. <a href="/privacidad">Aviso de privacidad</a>.
+        Responsable: photopoema. Usamos tu nombre, correo y, si lo das, tu WhatsApp para avisarte del lanzamiento. Puedes darte de baja cuando quieras desde cualquier correo o en info@photopoema.com. <a href="/privacidad">Aviso de privacidad</a>.
       </p>
     </form>
   );

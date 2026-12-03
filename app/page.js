@@ -15,7 +15,7 @@ export default function Home() {
         </header>
 
         <h1 className="titular entra d2">hay recuerdos que merecen un poema.</h1>
-        <p className="frase entra d2">Estamos preparando una nueva forma de regalar lo que sientes.</p>
+        <p className="frase entra d2"><span>Estamos preparando una nueva forma de</span> <span>regalar lo que sientes.</span></p>
         <p className="invita entra d3">Sé de las primeras personas en saberlo.</p>
 
         <div className="entra d3" style={{ width: "100%" }}>

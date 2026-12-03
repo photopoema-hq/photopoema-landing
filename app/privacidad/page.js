@@ -9,8 +9,7 @@ export default function Privacidad() {
     <main className="doc">
       <a href="/" className="volver">← Volver a photopoema</a>
       <h1>Aviso de privacidad</h1>
-      <p><strong>Lista de espera de photopoema.com</strong> · Versión landing-v0.2 · Última actualización: 3 de diciembre de 2026</p>
-      <p className="borrador">Borrador basado en el documento A-027 v0.2, pendiente de revisión legal. No constituye asesoría legal.</p>
+      <p><strong>Lista de espera de photopoema.com</strong> · Versión 1.0 · Fecha de última actualización: 3 de diciembre de 2026</p>
 
       <h2>1. Quién es responsable de tus datos</h2>
       <p>
@@ -44,7 +43,7 @@ export default function Privacidad() {
           <tr><td>Vercel</td><td>Alojamiento del sitio</td><td>Estados Unidos</td></tr>
           <tr><td>Supabase</td><td>Base de datos de la lista</td><td>Estados Unidos</td></tr>
           <tr><td>Resend</td><td>Envío de correos</td><td>Estados Unidos</td></tr>
-          <tr><td>Hostinger</td><td>Dominio y correo info@photopoema.com</td><td>Por confirmar</td></tr>
+          <tr><td>Hostinger</td><td>Dominio y correo info@photopoema.com</td><td>Fuera de México (centros de datos de Hostinger)</td></tr>
         </tbody>
       </table>
       <p>Como estos proveedores operan fuera de México, al aceptar este aviso consientes esa transferencia, necesaria para operar la lista. También podemos entregar datos a una autoridad cuando una ley lo exija.</p>

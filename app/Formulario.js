@@ -12,6 +12,34 @@ export function normalizaWhatsApp(v) {
   return null; // inválido
 }
 
+// Sugerencia de dominio mal escrito ("gmial.com" → "gmail.com"). Solo sugiere, nunca bloquea.
+const DOMINIOS = ["gmail.com", "hotmail.com", "outlook.com", "yahoo.com", "yahoo.com.mx", "icloud.com", "live.com", "live.com.mx", "hotmail.es", "outlook.es", "me.com", "prodigy.net.mx"];
+function distancia(a, b) {
+  const m = a.length, n = b.length;
+  if (Math.abs(m - n) > 2) return 3;
+  const d = Array.from({ length: m + 1 }, (_, i) => [i, ...Array(n).fill(0)]);
+  for (let j = 1; j <= n; j++) d[0][j] = j;
+  for (let i = 1; i <= m; i++)
+    for (let j = 1; j <= n; j++) {
+      d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
+    }
+  return d[m][n];
+}
+export function sugerenciaCorreo(email) {
+  const e = (email || "").trim().toLowerCase();
+  const at = e.lastIndexOf("@");
+  if (at < 1) return "";
+  const usuario = e.slice(0, at), dom = e.slice(at + 1);
+  if (!dom || DOMINIOS.includes(dom)) return "";
+  let mejor = "", min = 3;
+  for (const c of DOMINIOS) {
+    const k = distancia(dom, c);
+    if (k < min) { min = k; mejor = c; }
+  }
+  return mejor && min <= 2 ? `${usuario}@${mejor}` : "";
+}
+
 export default function Formulario() {
   const [f, setF] = useState({ nombre: "", email: "", whatsapp: "", consent: false, novedades: false, empresa: "" });
   const [errores, setErrores] = useState({});
@@ -120,6 +148,12 @@ export default function Formulario() {
         <label htmlFor="f-email">Tu correo</label>
         <input id="f-email" type="email" inputMode="email" autoComplete="email" maxLength={160} value={f.email} onChange={set("email")} aria-invalid={!!errores.email} aria-describedby={errores.email ? "e-email" : undefined} placeholder="nombre@correo.com" />
         {errores.email && <div className="err" id="e-email">{errores.email}</div>}
+        {!errores.email && sugerenciaCorreo(f.email) && (
+          <div className="ayuda sugerencia" aria-live="polite">
+            ¿Quisiste decir{" "}
+            <button type="button" className="sugerir" onClick={() => setF({ ...f, email: sugerenciaCorreo(f.email) })}>{sugerenciaCorreo(f.email)}</button>?
+          </div>
+        )}
       </div>
 
       <div className="campo">

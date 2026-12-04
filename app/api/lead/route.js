@@ -83,7 +83,8 @@ export async function POST(req) {
         method: "PATCH",
         body: JSON.stringify({ estado: "activo", unsubscribed_at: null, nombre, whatsapp: fila.whatsapp, consent_at: fila.consent_at, consent_version: fila.consent_version, marketing_opt_in: fila.marketing_opt_in }),
       });
-      await correoBienvenida({ id: prev.id, nombre, email }).catch(() => null);
+      const m = await correoBienvenida({ id: prev.id, nombre, email }).catch(() => null);
+      if (m && m.ok) await supa(`leads?id=eq.${prev.id}`, { method: "PATCH", body: JSON.stringify({ welcome_sent_at: new Date().toISOString(), welcome_email_id: m.id || null }) });
       return json({ status: "ok" });
     }
     return json({ status: "duplicado" });
@@ -96,7 +97,8 @@ export async function POST(req) {
   const lead = Array.isArray(ins.data) ? ins.data[0] : ins.data;
   try {
     const m = await correoBienvenida({ id: lead.id, nombre, email });
-    if (m && m.ok) await supa(`leads?id=eq.${lead.id}`, { method: "PATCH", body: JSON.stringify({ welcome_sent_at: new Date().toISOString() }) });
+    // welcome_sent_at = Resend lo ACEPTÓ (no "entregado"); la entrega llega por /api/resend-webhook
+    if (m && m.ok) await supa(`leads?id=eq.${lead.id}`, { method: "PATCH", body: JSON.stringify({ welcome_sent_at: new Date().toISOString(), welcome_email_id: m.id || null }) });
   } catch (e) {
     console.error("welcome mail failed");
   }

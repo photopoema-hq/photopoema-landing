@@ -16,3 +16,4 @@ create table if not exists public.invitaciones (
 );
 alter table public.invitaciones enable row level security;
 revoke all on public.invitaciones from anon, authenticated;
+grant select, insert, update on public.invitaciones to service_role;

@@ -1,0 +1,28 @@
+import { NextResponse } from "next/server";
+
+// Links cortos con UTM (redirect 302, temporal: se puede cambiar el destino sin que los navegadores lo cacheen).
+// Conserva el query string de entrada: parámetros extra se mantienen y, si el link ya trae un utm_*,
+// el de entrada gana (p. ej. /hola?utm_medium=correo).
+const CORTOS = {
+  "/hola": { utm_source: "encuesta", utm_medium: "whatsapp", utm_campaign: "video_vladimir" },
+  "/ig": { utm_source: "instagram", utm_medium: "bio" },
+  "/tt": { utm_source: "tiktok", utm_medium: "bio" },
+};
+
+export function middleware(req) {
+  const ruta = req.nextUrl.pathname.replace(/\/+$/, "").toLowerCase() || "/";
+  const utm = CORTOS[ruta];
+  if (!utm) return NextResponse.next();
+
+  const destino = new URL("/", req.nextUrl.origin);
+  for (const [k, v] of Object.entries(utm)) destino.searchParams.set(k, v);
+  for (const [k, v] of req.nextUrl.searchParams) destino.searchParams.set(k, v);
+
+  const res = NextResponse.redirect(destino, 302);
+  res.headers.set("Cache-Control", "no-store");
+  return res;
+}
+
+export const config = {
+  matcher: ["/hola", "/hola/", "/ig", "/ig/", "/tt", "/tt/", "/HOLA", "/IG", "/TT"],
+};

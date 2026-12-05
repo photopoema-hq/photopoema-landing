@@ -41,7 +41,6 @@ export async function POST(req) {
   const tipo = ev && ev.type;
   const d = (ev && ev.data) || {};
   const cuando = ev.created_at || new Date().toISOString();
-  const para = (Array.isArray(d.to) ? d.to[0] : d.to || "").toLowerCase().trim();
   const emailId = d.email_id || d.id || "";
 
   const cambios = { last_mail_event: tipo, last_mail_event_at: cuando };
@@ -50,14 +49,21 @@ export async function POST(req) {
   else if (tipo === "email.complained") Object.assign(cambios, { estado: "queja", complained_at: cuando });
   else return Response.json({ ok: true, ignorado: tipo || null });
 
-  // Primero por id del correo; si no hay coincidencia, por destinatario.
-  let r = { ok: false, data: [] };
-  if (emailId) r = await supa(`leads?welcome_email_id=eq.${enc(emailId)}`, { method: "PATCH", headers: { Prefer: "return=representation" }, body: JSON.stringify(cambios) });
-  if ((!r.ok || !Array.isArray(r.data) || r.data.length === 0) && para) {
-    // Respaldo solo para leads anteriores al webhook (sin welcome_email_id); evita que otros correos
-    // (p. ej. el CSV semanal a info@) toquen un lead por coincidir el destinatario.
-    r = await supa(`leads?email=eq.${enc(para)}&welcome_email_id=is.null`, { method: "PATCH", headers: { Prefer: "return=representation" }, body: JSON.stringify(cambios) });
+  // 1) Bitácora de uso (toda la cuenta: landing y tienda). Sin destinatario ni asunto.
+  //    Idempotente: (email_id, tipo) es la llave; los reintentos se ignoran.
+  if (emailId) {
+    const b = await supa("correo_eventos?on_conflict=email_id,tipo", {
+      method: "POST",
+      headers: { Prefer: "resolution=ignore-duplicates,return=minimal" },
+      body: JSON.stringify({ email_id: emailId, tipo, remitente: String(d.from || "").slice(0, 200) || null, evento_at: cuando }),
+    });
+    if (!b.ok) console.error("webhook bitacora failed", b.status); // no bloquea el resto
   }
+
+  // 2) Lead: SOLO por id del correo de bienvenida. Ya no se cruza por dirección, así que un
+  //    correo de la tienda (códigos de acceso) o el CSV a info@ nunca cambia el estado de un lead.
+  if (!emailId) return Response.json({ ok: true, tipo, filas: 0 });
+  const r = await supa(`leads?welcome_email_id=eq.${enc(emailId)}`, { method: "PATCH", headers: { Prefer: "return=representation" }, body: JSON.stringify(cambios) });
   if (!r.ok) {
     console.error("webhook update failed", r.status);
     return new Response("db", { status: 500 }); // Resend reintenta

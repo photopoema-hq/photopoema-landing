@@ -63,7 +63,15 @@ export async function POST(req) {
   // 2) Lead: SOLO por id del correo de bienvenida. Ya no se cruza por dirección, así que un
   //    correo de la tienda (códigos de acceso) o el CSV a info@ nunca cambia el estado de un lead.
   if (!emailId) return Response.json({ ok: true, tipo, filas: 0 });
-  const r = await supa(`leads?welcome_email_id=eq.${enc(emailId)}`, { method: "PATCH", headers: { Prefer: "return=representation" }, body: JSON.stringify(cambios) });
+
+  // 2b) Invitación A-018 (tabla invitaciones), también solo por id del correo.
+  const inv = tipo === "email.delivered" ? { entregado_at: cuando }
+    : tipo === "email.bounced" ? { estado: "rebotado", rebotado_at: cuando }
+    : { estado: "queja", queja_at: cuando };
+  const ri = await supa(`invitaciones?email_id=eq.${enc(emailId)}`, { method: "PATCH", headers: { Prefer: "return=minimal" }, body: JSON.stringify(inv) });
+  if (!ri.ok) console.error("webhook invitaciones failed", ri.status); // no bloquea el resto
+
+  const r =await supa(`leads?welcome_email_id=eq.${enc(emailId)}`, { method: "PATCH", headers: { Prefer: "return=representation" }, body: JSON.stringify(cambios) });
   if (!r.ok) {
     console.error("webhook update failed", r.status);
     return new Response("db", { status: 500 }); // Resend reintenta

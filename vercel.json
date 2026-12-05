@@ -7,10 +7,6 @@
     {
       "path": "/api/cron/export-leads",
       "schedule": "13 15 * * 1"
-    },
-    {
-      "path": "/api/cron/invitacion",
-      "schedule": "0 0 1 1 *"
     }
   ]
 }

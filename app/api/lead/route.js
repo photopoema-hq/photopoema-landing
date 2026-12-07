@@ -25,7 +25,14 @@ export async function POST(req) {
   try { b = await req.json(); } catch { return json({ status: "error" }, 400); }
 
   // honeypot o envío demasiado rápido: respuesta igual a éxito, sin guardar
-  if (corta(b.empresa, 200) || (typeof b.t === "number" && b.t < 1500)) return json({ status: "ok" });
+  // (acepta el nombre anterior "empresa" durante la transición de despliegue)
+  const trampa = corta(b.ref_extra, 200) || corta(b.empresa, 200);
+  const rapido = typeof b.t === "number" && b.t < 1500;
+  if (trampa || rapido) {
+    // se registra solo el motivo, sin ningún dato personal
+    console.warn("lead_descartado", JSON.stringify({ motivo: trampa ? "honeypot" : "demasiado_rapido", t: typeof b.t === "number" ? Math.round(b.t) : null }));
+    return json({ status: "ok" });
+  }
 
   const nombre = corta(b.nombre, 80).replace(/\s+/g, " ");
   const email = corta(b.email, 160).toLowerCase();
@@ -87,6 +94,7 @@ export async function POST(req) {
       if (m && m.ok) await supa(`leads?id=eq.${prev.id}`, { method: "PATCH", body: JSON.stringify({ welcome_sent_at: new Date().toISOString(), welcome_email_id: m.id || null }) });
       return json({ status: "ok" });
     }
+    console.warn("lead_descartado", JSON.stringify({ motivo: "duplicado" }));
     return json({ status: "duplicado" });
   }
   if (!ins.ok) {

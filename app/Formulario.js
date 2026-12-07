@@ -41,7 +41,7 @@ export function sugerenciaCorreo(email) {
 }
 
 export default function Formulario() {
-  const [f, setF] = useState({ nombre: "", email: "", whatsapp: "", consent: false, novedades: false, empresa: "" });
+  const [f, setF] = useState({ nombre: "", email: "", whatsapp: "", consent: false, novedades: false, ref_extra: "" });
   const [errores, setErrores] = useState({});
   const [estado, setEstado] = useState("listo"); // listo | enviando | exito | duplicado | error
   const [msg, setMsg] = useState("");
@@ -166,8 +166,8 @@ export default function Formulario() {
       </div>
 
       <div className="trampa" aria-hidden="true">
-        <label htmlFor="f-empresa">Empresa</label>
-        <input id="f-empresa" type="text" tabIndex={-1} autoComplete="off" value={f.empresa} onChange={set("empresa")} />
+        <label htmlFor="f-ref-extra">Referencia interna</label>
+        <input id="f-ref-extra" name="ref_extra" type="text" tabIndex={-1} autoComplete="off" data-lpignore="true" data-1p-ignore="true" value={f.ref_extra} onChange={set("ref_extra")} />
       </div>
 
       <label className="check">

@@ -115,3 +115,55 @@
 .s-solo-lector { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 html { scroll-behavior: smooth; scroll-padding-top: 76px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* v2.9.3 · Hero a sangre */
+.s-hero-sangre { display: flex; flex-direction: column; background: var(--s-fondo); }
+.s-hero-texto { padding: 32px 20px 28px; display: flex; flex-direction: column; gap: 20px; justify-content: center; }
+.s-hero-texto h1 { margin: 0; font-size: 38px; line-height: 1.06; font-weight: 600; color: var(--s-oscuro); letter-spacing: -.03em; }
+.s-hero-lead { margin: 0; font-size: 17px; line-height: 1.55; color: #3A2A58; max-width: 480px; }
+.s-hero-texto .s-hero-botones { margin: 6px 0 0; }
+.s-hero-texto .s-hero-botones .s-btn { flex: 1 1 100%; }
+.s-btn-grande { min-height: 56px; font-size: 17px; }
+.s-hero-linea { margin: 0; font-size: 13px; color: var(--s-suave); }
+.s-hero-sala { position: relative; width: 100%; aspect-ratio: 1 / 1; overflow: hidden; background: linear-gradient(180deg, #EBDCCB 0%, #E3CFB8 72%, #C9A77C 72%, #B98F63 100%); display: grid; place-items: center; }
+.s-hero-pieza { margin-top: -6%; }
+.s-hero-pieza .s-pieza { width: 125px; }
+.s-hero-ej { position: absolute; left: 12px; bottom: 12px; background: rgba(255,255,255,.92); color: var(--s-primario); font-size: 12px; font-weight: 600; padding: 5px 10px; border-radius: 999px; }
+@media (min-width: 860px) {
+  .s-hero-sangre { flex-direction: row; align-items: stretch; }
+  .s-hero-texto { flex: 1 1 0; min-width: 0; padding: 56px 48px 56px 64px; }
+  .s-hero-texto h1 { font-size: 58px; }
+  .s-hero-lead { font-size: 20px; }
+  .s-hero-texto .s-hero-botones .s-btn { flex: 0 0 auto; }
+  .s-hero-sala { flex: none; width: 60%; max-width: 864px; aspect-ratio: auto; min-height: 560px; }
+  .s-hero-pieza .s-pieza { width: 250px; }
+}
+
+/* Franja de confianza */
+.s-franja { background: #fff; border-top: 1px solid var(--s-borde); border-bottom: 1px solid var(--s-borde); }
+.s-franja-in { max-width: 1312px; margin: 0 auto; padding: 24px 20px; display: grid; gap: 20px; }
+.s-franja-it { display: flex; gap: 14px; align-items: flex-start; }
+.s-icono { flex: none; width: 48px; height: 48px; border-radius: 24px; background: var(--s-crema); display: flex; align-items: center; justify-content: center; }
+.s-franja-it h2 { font-size: 16px; font-weight: 600; margin: 0 0 4px; line-height: 1.3; letter-spacing: 0; color: var(--s-oscuro); }
+.s-franja-it p { font-size: 14px; line-height: 1.55; color: var(--s-suave); margin: 0; }
+.s-franja-it p a { display: inline-block; padding: 14px 2px; margin: -14px 0; color: var(--s-primario); font-weight: 600; }
+@media (min-width: 860px) { .s-franja-in { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; padding: 28px 64px; } }
+
+/* Contacto */
+.s-form { display: grid; gap: 18px; margin-top: 28px; }
+.s-campo { display: grid; gap: 6px; }
+.s-campo label { font-weight: 600; font-size: 15px; color: var(--s-oscuro); }
+.s-campo .s-op { font-weight: 400; color: var(--s-suave); }
+.s-campo input, .s-campo textarea { font: 400 16px/1.4 var(--sans); padding: 12px 14px; min-height: 48px; border: 1px solid var(--s-borde2); border-radius: 12px; background: #fff; color: var(--s-oscuro); width: 100%; box-sizing: border-box; }
+.s-campo textarea { min-height: 140px; resize: vertical; }
+.s-campo input:focus-visible, .s-campo textarea:focus-visible { outline: 3px solid var(--s-acento); outline-offset: 1px; }
+.s-campo [aria-invalid="true"] { border-color: #B3261E; }
+.s-err { color: #B3261E; font-size: 14px; margin: 0 !important; }
+.s-aviso-ok { background: #EAF6EE; border: 1px solid #A8D5B5; color: #1B5E32; border-radius: 14px; padding: 16px 18px; font-size: 16px; }
+.s-aviso-err { background: #FDECEA; border: 1px solid #F2B8B5; color: #8C1D18; border-radius: 14px; padding: 14px 16px; font-size: 15px; }
+.s-cartas { display: grid; gap: 12px; margin-top: 40px; }
+.s-carta { background: var(--s-crema); border-radius: 20px; padding: 18px 20px; }
+.s-carta h2 { font-size: 17px !important; margin: 0 0 4px !important; }
+.s-carta p { margin: 0; font-size: 15px; }
+.s-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+@media (min-width: 860px) { .s-cartas { grid-template-columns: repeat(3, 1fr); } }

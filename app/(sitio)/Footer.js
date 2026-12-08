@@ -12,6 +12,7 @@ export default function Footer() {
           <a href="/garantia">Garantía</a>
           {APERTURA && <a href="/mi-pedido">Mi pedido</a>}
           <a href="/contacto">Contacto</a>
+          <a href="/terminos">Términos y condiciones</a>
           <a href="/privacidad">Aviso de privacidad</a>
         </nav>
         <p className="s-footer-pie">© photopoema · <a href="mailto:info@photopoema.com">info@photopoema.com</a></p>

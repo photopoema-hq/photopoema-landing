@@ -5,7 +5,7 @@ const MARCOS = {
   blanco: { marco: "#FFFFFF", pase: "#F4F0E6", nombre: "Blanco · Con dedicatoria" },
 };
 
-export default function Pieza({ variante = "madera" }) {
+export default function Pieza({ variante = "madera", titulo, detalle }) {
   const m = MARCOS[variante] || MARCOS.madera;
   return (
     <figure className="s-pieza">
@@ -23,7 +23,7 @@ export default function Pieza({ variante = "madera" }) {
           </svg>
         </div>
       </div>
-      <figcaption>{m.nombre}</figcaption>
+      {(titulo || detalle) ? (<figcaption>{titulo || m.nombre}{detalle && <><br />{detalle}</>}<br /><em>Foto de ejemplo</em></figcaption>) : null}
     </figure>
   );
 }

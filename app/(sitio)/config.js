@@ -9,8 +9,9 @@ export const CTA = APERTURA
   : { texto: "Avísame", href: "/?utm_source=sitio&utm_medium=boton" };
 export const NAV = [
   { texto: "Cómo funciona", href: "/como-funciona" },
-  { texto: "Ejemplos", href: "/inicio#ejemplos" },
-  { texto: "Preguntas", href: "/garantia#preguntas" },
+  { texto: "Garantía y preguntas", href: "/garantia" },
+  { texto: "Envíos y entrega", href: "/envios" },
+  { texto: "Contacto", href: "/contacto" },
 ];
 
 // Costo de la zona B: vacío hasta que Vladimir lo apruebe. Con valor (por ejemplo "90") el texto lo muestra.

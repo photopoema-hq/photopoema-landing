@@ -7,6 +7,7 @@ const CORTOS = {
   "/hola": { utm_source: "encuesta", utm_medium: "whatsapp", utm_campaign: "video_vladimir" },
   "/ig": { utm_source: "instagram", utm_medium: "bio" },
   "/tt": { utm_source: "tiktok", utm_medium: "bio" },
+  "/is": { utm_source: "instagram", utm_medium: "story", utm_campaign: "video_vladimir" },
 };
 
 export function middleware(req) {
@@ -24,5 +25,5 @@ export function middleware(req) {
 }
 
 export const config = {
-  matcher: ["/hola", "/hola/", "/ig", "/ig/", "/tt", "/tt/", "/HOLA", "/IG", "/TT"],
+  matcher: ["/hola", "/hola/", "/ig", "/ig/", "/tt", "/tt/", "/is", "/is/", "/HOLA", "/IG", "/TT", "/IS"],
 };

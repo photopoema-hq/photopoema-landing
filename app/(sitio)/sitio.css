@@ -26,8 +26,8 @@
 .s-btn-chico { min-height: 44px; padding: 0 20px; font-size: 15px; border-radius: 12px; white-space: nowrap; }
 .s-btn-fantasma { background: #fff; color: var(--s-primario); border: 1px solid var(--s-borde2); }
 .s-btn-fantasma:hover { background: var(--s-fondo); }
-.s-btn-acento { background: var(--s-acento); }
-.s-btn-acento:hover { background: #D10A6B; }
+.s-btn-acento { background: var(--s-acento); color: var(--s-oscuro); }
+.s-btn-acento:hover { background: #FF5FA8; }
 .s-btn:focus-visible, .s-nav a:focus-visible, .s-footer a:focus-visible, .s-logo:focus-visible { outline: 3px solid var(--s-acento); outline-offset: 2px; }
 
 /* Secciones */
@@ -102,3 +102,16 @@
 .s-footer-nav a { color: var(--s-oscuro); font-size: 15px; min-height: 44px; display: inline-flex; align-items: center; }
 .s-footer-pie { font-size: 14px; color: var(--s-suave); margin: 12px 0 0; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* Borrador legal (solo vista previa) */
+.s-borr { border: 1px dashed #B58900; background: #FFFBE6; border-radius: 16px; padding: 14px 16px 4px; margin: 12px 0 18px; }
+.s-borr-tag { display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: .02em; color: #5A4300; background: #FFF4C2; border-radius: 999px; padding: 3px 10px; margin-bottom: 8px; }
+
+/* Enlaces: objetivo táctil >= 44 px (en texto corrido se amplía con relleno sin mover la línea) */
+.s-sec p a:not(.s-btn), .s-footer-pie a { display: inline-block; padding: 14px 2px; margin: -14px 0; color: var(--s-primario); font-weight: 600; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.s-bloque a { display: inline-flex; align-items: center; min-height: 44px; }
+.s-sec p a:not(.s-btn):focus-visible, .s-bloque a:focus-visible, .s-footer-pie a:focus-visible { outline: 3px solid var(--s-acento); outline-offset: 2px; border-radius: 4px; }
+.s-pasos p a { display: inline-flex; align-items: center; min-height: 44px; }
+.s-solo-lector { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

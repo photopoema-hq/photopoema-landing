@@ -12,3 +12,6 @@ export const NAV = [
   { texto: "Ejemplos", href: "/inicio#ejemplos" },
   { texto: "Preguntas", href: "/garantia#preguntas" },
 ];
+
+// Costo de la zona B: vacío hasta que Vladimir lo apruebe. Con valor (por ejemplo "90") el texto lo muestra.
+export const ZONE_B_COSTO = process.env.NEXT_PUBLIC_ZONE_B_COSTO || "";

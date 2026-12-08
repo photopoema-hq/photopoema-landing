@@ -5,7 +5,7 @@ export default function Header() {
     <header className="s-header">
       <div className="s-header-in">
         <a href="/inicio" className="s-logo" aria-label="photopoema, ir al inicio">
-          <img src="/logo.png" alt="" width="28" height="40" />
+          <picture><source srcSet="/logo.webp" type="image/webp" /><img src="/logo.png" alt="" width="28" height="40" /></picture>
           <span>photopoema</span>
         </a>
         <nav aria-label="Principal" className="s-nav">

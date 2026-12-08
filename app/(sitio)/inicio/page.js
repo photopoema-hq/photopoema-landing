@@ -11,43 +11,75 @@ export const metadata = {
 
 // Textos: handoff A-008 v2.7.1 (2.0), apoyo de 4.0 para las descripciones cortas y los textos de tarjetas ya aprobados en el configurador.
 const PASOS = [
-  ["Sube tu foto", "Elige la foto que quieres regalar."],
-  ["Elige poema y diseño", "Escoge un poema y el estilo del cuadro."],
-  ["Personaliza", "Agrega una dedicatoria si quieres."],
-  ["Paga", "Revisas cómo queda antes de pagar."],
-  ["Recibe", "Te avisamos cuando tu pedido esté listo y cómo lo recibes."],
+  ["Sube tu foto", "Elige una foto tuya. Te avisamos si la calidad alcanza para imprimirla."],
+  ["Elige poema y diseño", "Escoge un poema y la plantilla que más te guste."],
+  ["Personaliza", "Marco y dedicatoria opcional. Ves cómo queda al instante."],
+  ["Paga", "Ves el total desglosado antes de pagar."],
+  ["Recibe", "Te lo entregamos listo para colgar."],
 ];
 
 export const FAQ_INICIO = [
-  { p: "¿Qué medidas hay?", r: "Marcos en blanco, negro o madera clara, con vidrio antirreflejante. Las medidas disponibles, en pulgadas, las ves al crear tu pieza." },
-  { p: "¿Qué foto necesito?", r: "Una foto nítida, lo más grande posible; la de tu teléfono suele servir. Si la calidad es baja para la medida que elegiste, te avisamos antes de pagar." },
-  { p: "¿Puedo escribir mi propio poema?", r: "Sí. Puedes elegir uno de nuestros poemas o escribir tu propio texto. Si es tuyo, de dominio público o tienes autorización, lo imprimimos." },
-  { p: "¿Cuánto tarda?", r: "Armamos los pedidos en dos lotes por semana, lunes y jueves, con corte a las 12:00 h. No prometemos una fecha exacta: cuando tu pieza está lista, acordamos contigo la entrega." },
-  { p: "¿Cómo sigo mi pedido?", r: "Con el correo de tu compra y un código de 6 dígitos entras a Mi pedido y ves en qué paso va." },
+  { p: "¿Qué medidas hay?", r: "Trabajamos en pulgadas: 8 × 10 in (20.3 × 25.4 cm) y 11 × 14 in (27.9 × 35.6 cm). Otras medidas llegan después." },
+  { p: "¿Qué foto necesito?", r: "Una foto original, sin filtros ni recortes. Te avisamos antes de pagar si la calidad no alcanza para imprimirla." },
+  { p: "¿Puedo escribir mi propio poema?", r: "Sí. Puedes elegir uno de nuestra biblioteca o escribir tu texto. Si es tuyo o de otra persona, confirmas que tienes derecho a imprimirlo." },
+  { p: "¿Cuánto tarda?", r: "Producimos por lotes: lunes y jueves a las 12:00. Si pagas antes del corte, tu pedido entra a ese lote. Te avisamos por correo en cada paso. No prometemos una fecha exacta." },
+  { p: "¿Cómo sigo mi pedido?", r: "Entra a «Mi pedido» con tu correo. Te enviamos un código de 6 dígitos, sin contraseña." },
 ];
+
+const EJEMPLOS = [
+  ["madera", "Madera clara · Clásico", "Cálido y sereno, para regalar con calma."],
+  ["negro", "Negro · Inmersivo", "La foto protagonista, con un poema que la acompaña."],
+  ["blanco", "Blanco · Con dedicatoria", "Tu mensaje, escrito junto al poema."],
+];
+
+const Icono = ({ d, extra }) => (
+  <span className="s-icono" aria-hidden="true">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2E0466" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">{d}{extra}</svg>
+  </span>
+);
 
 export default function Inicio() {
   return (
     <>
-      <section className="s-sec s-hero" aria-labelledby="h-hero">
-        <div>
-          <h1 id="h-hero">Tu foto y un poema, en un cuadro enmarcado</h1>
-          <p className="s-lead" style={{ marginTop: 18 }}>Sube tu foto, elige un poema y mira cómo queda antes de pagar. Lo imprimimos, lo enmarcamos y te lo entregamos.</p>
+      <section className="s-hero-sangre" aria-label="Presentación">
+        <div className="s-hero-texto">
+          <h1>Regala lo que sientes</h1>
+          <p className="s-hero-lead">Tu foto y un poema, en un cuadro enmarcado. Míralo antes de pagar.</p>
           <div className="s-hero-botones">
-            <a href={CTA.href} className="s-btn">{CTA.texto}</a>
-            <a href="#como-funciona" className="s-btn s-btn-fantasma">Cómo funciona</a>
+            <a href={CTA.href} className="s-btn s-btn-grande">{CTA.texto}</a>
+            <a href="#como-funciona" className="s-btn s-btn-fantasma s-btn-grande">Cómo funciona</a>
           </div>
           <p className="s-hero-linea">Marco blanco, negro o madera clara · Vidrio antirreflejante · Medidas en pulgadas</p>
         </div>
-        <div className="s-hero-foto"><Pieza variante="madera" /></div>
+        <div className="s-hero-sala" role="img" aria-label="Sala con una pieza de photopoema colgada en la pared (imagen de ejemplo)">
+          <div className="s-hero-pieza"><Pieza variante="madera" /></div>
+          <span className="s-hero-ej">Foto de ejemplo</span>
+        </div>
+      </section>
+
+      <section className="s-franja" aria-label="Garantías y entrega">
+        <div className="s-franja-in">
+          <div className="s-franja-it">
+            <Icono d={<><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z" /><circle cx="12" cy="12" r="3" /></>} />
+            <div><h2>Lo que ves es lo que se imprime</h2><p>Revisas tu pieza y la apruebas antes de pagar.</p></div>
+          </div>
+          <div className="s-franja-it">
+            <Icono d={<><path d="M12 3l8 3v6c0 5-3.4 8.2-8 9-4.6-.8-8-4-8-9V6l8-3z" /><path d="M9 12l2 2 4-4" /></>} />
+            <div><h2>Si llega dañada</h2><p>Si tu pieza llega dañada, escríbenos. <a href="/garantia">Ver garantía</a></p></div>
+          </div>
+          <div className="s-franja-it">
+            <Icono d={<><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z" /><circle cx="12" cy="10" r="2.5" /></>} />
+            <div><h2>Entrega según tu código postal</h2><p>La llevamos nosotros en CDMX y zona cercana; al interior, por paquetería. <a href="/envios">Ver envíos y entrega</a></p></div>
+          </div>
+        </div>
       </section>
 
       <section id="ejemplos" className="s-sec" aria-labelledby="h-ejemplos">
         <h2 id="h-ejemplos">Así se ve una pieza</h2>
+        <p>Cada pieza combina tu foto con un poema. Estas son algunas formas de verla. Ejemplos con una foto de muestra: la tuya reemplaza la foto y tú eliges el poema.</p>
         <div className="s-piezas">
-          <Pieza variante="madera" /><Pieza variante="negro" /><Pieza variante="blanco" />
+          {EJEMPLOS.map(([v, t, d]) => (<Pieza key={v} variante={v} titulo={t} detalle={d} />))}
         </div>
-        <p className="s-nota">Ejemplos con una foto de muestra. La tuya reemplaza la foto y eliges el poema.</p>
       </section>
 
       <section id="como-funciona" className="s-sec" aria-labelledby="h-como">
@@ -56,15 +88,6 @@ export default function Inicio() {
           {PASOS.map(([t, d]) => (<li key={t}><h3>{t}</h3><p>{d}</p></li>))}
         </ol>
         <p style={{ marginTop: 28 }}><a href={CTA.href} className="s-btn">{CTA.texto}</a></p>
-      </section>
-
-      <section className="s-sec" aria-labelledby="h-confianza">
-        <h2 id="h-confianza" className="s-solo-lector">Por qué confiar en photopoema</h2>
-        <div className="s-confianza">
-          <div className="s-bloque"><h3>Lo que ves es lo que se imprime</h3><p>Antes de pagar ves tu pieza con tu foto y tu poema, y apruebas cómo queda.</p></div>
-          <div className="s-bloque" id="garantia-bloque"><h3>Si llega dañada</h3><p>Si algo llega dañado o distinto de lo que aprobaste, lo resolvemos.</p><a href="/garantia">Conoce la garantía</a></div>
-          <div className="s-bloque"><h3>Entrega según tu código postal</h3><p>La forma y el costo de la entrega dependen de tu código postal, y los ves antes de pagar.</p><a href="/envios">Envíos y entrega</a></div>
-        </div>
       </section>
 
       <section id="preguntas" className="s-sec s-sec-angosta" aria-labelledby="h-preguntas">

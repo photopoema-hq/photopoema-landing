@@ -1,4 +1,5 @@
 import { CTA, NAV, APERTURA } from "./config";
+import { MI_PEDIDO } from "../../brand/links";
 
 export default function Header() {
   return (
@@ -10,10 +11,10 @@ export default function Header() {
         </a>
         <nav aria-label="Principal" className="s-nav">
           {NAV.map((n) => (<a key={n.href} href={n.href}>{n.texto}</a>))}
-          {APERTURA && <a href="/mi-pedido">Mi pedido</a>}
+          {APERTURA && <a href={MI_PEDIDO}>Mi pedido</a>}
         </nav>
         <div className="s-header-cta">
-          {APERTURA && <a href="/mi-pedido" className="s-solo-movil">Mi pedido</a>}
+          {APERTURA && <a href={MI_PEDIDO} className="s-solo-movil">Mi pedido</a>}
           <a href={CTA.href} className="s-btn s-btn-chico">{CTA.texto}</a>
         </div>
       </div>

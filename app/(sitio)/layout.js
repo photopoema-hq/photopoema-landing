@@ -1,6 +1,7 @@
 import Header from "./Header";
 import Footer from "./Footer";
 import { BORRADOR } from "./config";
+import "../../brand/tokens.css";
 import "./sitio.css";
 
 // Esqueleto del sitio completo. Rutas fuera del índice de buscadores hasta que Vladimir autorice la apertura.

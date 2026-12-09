@@ -1,4 +1,5 @@
 import { APERTURA } from "./config";
+import { MI_PEDIDO } from "../../brand/links";
 
 export default function Footer() {
   return (
@@ -10,7 +11,7 @@ export default function Footer() {
           <a href="/garantia#preguntas">Preguntas frecuentes</a>
           <a href="/envios">Envíos y entrega</a>
           <a href="/garantia">Garantía</a>
-          {APERTURA && <a href="/mi-pedido">Mi pedido</a>}
+          {APERTURA && <a href={MI_PEDIDO}>Mi pedido</a>}
           <a href="/contacto">Contacto</a>
           <a href="/terminos">Términos y condiciones</a>
           <a href="/privacidad">Aviso de privacidad</a>

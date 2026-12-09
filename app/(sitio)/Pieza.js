@@ -1,6 +1,6 @@
 // Pieza de ejemplo con foto de muestra (ilustración), marcada como ejemplo. 2.0 y Giventti sustituyen por piezas reales.
 const MARCOS = {
-  madera: { marco: "#C9A77C", pase: "#FBF9FD", nombre: "Madera clara · Clásico" },
+  madera: { marco: "#C9A77C", pase: "#FBF9FD", nombre: "Madera natural · Clásico" },
   negro: { marco: "#1C1C24", pase: "#FFFFFF", nombre: "Negro · Inmersivo" },
   blanco: { marco: "#FFFFFF", pase: "#F4F0E6", nombre: "Blanco · Con dedicatoria" },
 };

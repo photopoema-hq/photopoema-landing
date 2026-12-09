@@ -163,3 +163,5 @@ html { scroll-behavior: smooth; scroll-padding-top: 76px; }
 .s-carta p { margin: 0; font-size: 15px; }
 .s-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 @media (min-width: 860px) { .s-cartas { grid-template-columns: repeat(3, 1fr); } }
+
+.s-nota-form { font-size: 14px !important; color: var(--s-suave); margin: 0 !important; }

@@ -29,7 +29,7 @@ export default function ComoFunciona() {
       </section>
       <section className="s-sec s-sec-angosta" style={{ paddingTop: 0 }}>
         <h2>Dos lotes por semana</h2>
-        <p>Armamos los pedidos en lotes: lunes y jueves. Los pedidos pagados antes de las 12:00 h (hora de Ciudad de México) de ese día entran al lote. No prometemos una fecha exacta de entrega.</p>
+        <p>Armamos los pedidos en lotes: lunes y jueves. Los pedidos pagados antes de las 12:00 h (hora de Ciudad de México) de ese día entran al lote. Cada lote lleva una fecha estimada, no una fecha exacta. te la confirmamos por correo cuando tu pedido entra al lote y te avisamos si cambia. En diciembre, por la temporada, el enmarcado puede tardar algunos días más.</p>
         <p>Las medidas están en pulgadas.</p>
         <p style={{ marginTop: 18 }}><a href={CTA.href} className="s-btn">{CTA.texto}</a></p>
       </section>

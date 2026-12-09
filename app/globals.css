@@ -128,3 +128,6 @@ footer.pie .lema { font-family: var(--serif); font-style: italic; font-size: 14p
 .compartir { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; margin-top: 18px; padding: 10px 26px; line-height: 1.2; text-align: center; border-radius: 999px; border: 1.5px solid var(--violeta); background: #fff; color: var(--violeta); font: 600 16px/1.2 var(--sans); text-decoration: none; cursor: pointer; }
 .compartir:hover { background: #F5F2FA; }
 .compartir:focus-visible { outline: 3px solid var(--magenta); outline-offset: 2px; }
+
+/* Pulido 6-10: enlaces de texto con objetivo táctil >= 44 px sin mover la línea */
+footer.pie a, label a, .legal a, main p a { display: inline-block; padding: 14px 2px; margin: -14px 0; }

@@ -19,7 +19,7 @@ export default function Envios() {
       </section>
       <section className="s-sec s-sec-angosta" style={{ paddingTop: 0 }}>
         <h2>Lotes de producción</h2>
-        <p>Preparamos lotes los lunes y los jueves. Los pedidos pagados antes de las 12:00 horas de cada lote entran a ese lote. Los pedidos posteriores entran al siguiente. Te confirmamos por mensaje cuando tu cuadro sale a entrega, sin fecha prometida de antemano.</p>
+        <p>Preparamos lotes los lunes y los jueves. Los pedidos pagados antes de las 12:00 horas de cada lote entran a ese lote. Los pedidos posteriores entran al siguiente. Te confirmamos por mensaje cuando tu cuadro sale a entrega, con una fecha estimada por lote, no una fecha exacta. En diciembre, por la temporada, el enmarcado puede tardar algunos días más.</p>
 
         <h2 style={{ marginTop: 40 }}>Zona A: entrega a domicilio incluida en el precio</h2>
         <p>Cuauhtémoc, Venustiano Carranza, Iztacalco, Benito Juárez y colonias seleccionadas de Miguel Hidalgo. El costo de entrega ya está incluido en el precio de tu cuadro. Escribe tu código postal en el carrito y lo confirmamos.</p>

@@ -1,5 +1,6 @@
 import FormularioContacto from "./FormularioContacto";
 import { APERTURA } from "../config";
+import { MI_PEDIDO } from "../../../brand/links";
 
 export const metadata = {
   title: "Contacto · photopoema",
@@ -17,7 +18,7 @@ export default function Contacto() {
       <div className="s-cartas">
         <div className="s-carta"><h2>Correo</h2><p><a href="mailto:info@photopoema.com">info@photopoema.com</a></p></div>
         <div className="s-carta"><h2>WhatsApp</h2><p>Por definir</p></div>
-        <div className="s-carta"><h2>¿Ya hiciste un pedido?</h2><p>{APERTURA ? <a href="/mi-pedido">Ir a Mi pedido</a> : "Mi pedido estará disponible al abrir."}</p></div>
+        <div className="s-carta"><h2>¿Ya hiciste un pedido?</h2><p>{APERTURA ? <a href={MI_PEDIDO}>Ir a Mi pedido</a> : "Mi pedido estará disponible al abrir."}</p></div>
       </div>
     </section>
   );

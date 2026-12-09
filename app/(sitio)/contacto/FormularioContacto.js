@@ -74,6 +74,7 @@ export default function FormularioContacto() {
         <label htmlFor="c-extra">No llenar este campo</label>
         <input id="c-extra" name="ref_extra" tabIndex={-1} autoComplete="off" />
       </div>
+      <p className="s-nota-form">Usamos tu nombre y correo solo para responder tu mensaje. Lee el <a href="/privacidad">aviso de privacidad</a>.</p>
       {estado === "error" && (
         <p className="s-aviso-err" role="alert">No pudimos enviar tu mensaje. Intenta de nuevo o escríbenos a info@photopoema.com.</p>
       )}

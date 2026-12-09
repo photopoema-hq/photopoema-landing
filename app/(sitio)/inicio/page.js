@@ -22,12 +22,12 @@ export const FAQ_INICIO = [
   { p: "¿Qué medidas hay?", r: "Trabajamos en pulgadas: 8 × 10 in (20.3 × 25.4 cm) y 11 × 14 in (27.9 × 35.6 cm). Otras medidas llegan después." },
   { p: "¿Qué foto necesito?", r: "Una foto original, sin filtros ni recortes. Te avisamos antes de pagar si la calidad no alcanza para imprimirla." },
   { p: "¿Puedo escribir mi propio poema?", r: "Sí. Puedes elegir uno de nuestra biblioteca o escribir tu texto. Si es tuyo o de otra persona, confirmas que tienes derecho a imprimirlo." },
-  { p: "¿Cuánto tarda?", r: "Producimos por lotes: lunes y jueves a las 12:00. Si pagas antes del corte, tu pedido entra a ese lote. Te avisamos por correo en cada paso. No prometemos una fecha exacta." },
+  { p: "¿Cuánto tarda?", r: "Producimos por lotes: lunes y jueves a las 12:00. Si pagas antes del corte, tu pedido entra a ese lote. Te avisamos por correo en cada paso. Cada lote lleva una fecha estimada, no una fecha exacta; si cambia, te avisamos. En diciembre puede tardar algunos días más." },
   { p: "¿Cómo sigo mi pedido?", r: "Entra a «Mi pedido» con tu correo. Te enviamos un código de 6 dígitos, sin contraseña." },
 ];
 
 const EJEMPLOS = [
-  ["madera", "Madera clara · Clásico", "Cálido y sereno, para regalar con calma."],
+  ["madera", "Madera natural · Clásico", "Cálido y sereno, para regalar con calma."],
   ["negro", "Negro · Inmersivo", "La foto protagonista, con un poema que la acompaña."],
   ["blanco", "Blanco · Con dedicatoria", "Tu mensaje, escrito junto al poema."],
 ];
@@ -49,7 +49,7 @@ export default function Inicio() {
             <a href={CTA.href} className="s-btn s-btn-grande">{CTA.texto}</a>
             <a href="#como-funciona" className="s-btn s-btn-fantasma s-btn-grande">Cómo funciona</a>
           </div>
-          <p className="s-hero-linea">Marco blanco, negro o madera clara · Vidrio antirreflejante · Medidas en pulgadas</p>
+          <p className="s-hero-linea">Marco blanco, negro o madera natural · Con vidrio · Medidas en pulgadas</p>
         </div>
         <div className="s-hero-sala" role="img" aria-label="Sala con una pieza de photopoema colgada en la pared (imagen de ejemplo)">
           <div className="s-hero-pieza"><Pieza variante="madera" /></div>

@@ -1,8 +1,6 @@
-import "@fontsource/montserrat/latin-300.css";
 import "@fontsource/montserrat/latin-400.css";
 import "@fontsource/montserrat/latin-500.css";
 import "@fontsource/montserrat/latin-600.css";
-import "@fontsource/montserrat/latin-700.css";
 import "@fontsource/lora/latin-400-italic.css";
 import "./globals.css";
 
@@ -27,7 +25,8 @@ export const metadata = {
     images: [{ url: "/og.png", width: 1200, height: 630, alt: "photopoema · próximamente" }],
   },
   twitter: { card: "summary_large_image", title: TITLE, description: DESC, images: ["/og.png"] },
-  icons: { icon: [{ url: "/favicon-32.png", sizes: "32x32" }, { url: "/icon-192.png", sizes: "192x192" }], apple: "/apple-icon.png" },
+  icons: { icon: [{ url: "/favicon.ico", sizes: "any" }, { url: "/favicon-32.png", sizes: "32x32", type: "image/png" }, { url: "/icon-192.png", sizes: "192x192", type: "image/png" }], apple: "/apple-icon.png" },
+  manifest: "/manifest.webmanifest",
 };
 
 export const viewport = { themeColor: "#F4F0E6", width: "device-width", initialScale: 1 };

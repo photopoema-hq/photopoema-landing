@@ -40,6 +40,20 @@ export function sugerenciaCorreo(email) {
   return mejor && min <= 2 ? `${usuario}@${mejor}` : "";
 }
 
+const URL_COMPARTIR = "https://photopoema.com/?utm_source=compartir&utm_medium=boton";
+const TEXTO_COMPARTIR = "Hay recuerdos que merecen un poema. photopoema prepara una nueva forma de regalar lo que sientes. Entérate primero:";
+
+// Botón "Compartir": menú nativo del teléfono si existe; si no, enlace directo a WhatsApp.
+function Compartir() {
+  const [nativo, setNativo] = useState(false);
+  useEffect(() => { setNativo(typeof navigator !== "undefined" && typeof navigator.share === "function"); }, []);
+  async function compartir() {
+    try { await navigator.share({ title: "photopoema", text: TEXTO_COMPARTIR, url: URL_COMPARTIR }); } catch { /* cancelado */ }
+  }
+  if (nativo) return <button type="button" className="compartir" onClick={compartir}>Compartir con alguien especial</button>;
+  return <a className="compartir" href={"https://wa.me/?text=" + encodeURIComponent(TEXTO_COMPARTIR + " " + URL_COMPARTIR)} target="_blank" rel="noopener noreferrer">Compartir por WhatsApp</a>;
+}
+
 export default function Formulario() {
   const [f, setF] = useState({ nombre: "", email: "", whatsapp: "", consent: false, novedades: false, ref_extra: "" });
   const [errores, setErrores] = useState({});
@@ -121,11 +135,14 @@ export default function Formulario() {
             <>
               <h2>¡Gracias, {nombreOk}!</h2>
               <p>Ya estás en la lista. Te escribiremos muy pronto.</p>
+              <p className="paso">Te enviamos un mensaje de bienvenida; si no lo ves, revisa promociones o spam.</p>
+              <Compartir />
             </>
           ) : (
             <>
               <h2>¡Hola de nuevo, {nombreOk}!</h2>
               <p>Este correo ya está en la lista. No tienes que hacer nada más: te avisaremos.</p>
+              <Compartir />
             </>
           )}
         </div>

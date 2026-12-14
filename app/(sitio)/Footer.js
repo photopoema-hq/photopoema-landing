@@ -22,7 +22,7 @@ export default function Footer() {
           {TELEFONO ? <> · <a href={TEL_HREF}>{TELEFONO}</a> (llamadas y WhatsApp)</> : ES_VISTA_PREVIA ? <> · [TELEFONO_ATENCION]</> : null}
           {DOMICILIO ? <> · {DOMICILIO}</> : ES_VISTA_PREVIA ? <> · [DOMICILIO_CONSTANCIA]</> : null}
         </p>
-        {HORARIO && TELEFONO ? <p className="s-footer-pie">Horario de atención: {HORARIO}</p> : null}
+        {HORARIO && TELEFONO ? <p className="s-footer-pie">Atención personalizada: {HORARIO}</p> : null}
       </div>
     </footer>
   );

@@ -1,6 +1,7 @@
 import Pluma from "../Pluma";
 import Formulario from "../Formulario";
 import Redes from "../Redes";
+import { PROVEEDOR_NOMBRE, DOMICILIO, CORREO } from "../../brand/proveedor";
 
 export const metadata = {
   title: "Lista de espera · photopoema",
@@ -34,9 +35,9 @@ export default function ListaDeEspera() {
 
         <footer className="pie entra d4">
           <p>
-            © photopoema
+            photopoema · {PROVEEDOR_NOMBRE}, persona física con actividad empresarial · <a href={`mailto:${CORREO}`}>{CORREO}</a>{DOMICILIO ? <> · {DOMICILIO}</> : null}
             <br />
-            <a href="/privacidad">Aviso de privacidad</a> · Contacto: <a href="mailto:info@photopoema.com">info@photopoema.com</a>
+            <a href="/privacidad">Aviso de privacidad</a>
           </p>
         </footer>
       </main>

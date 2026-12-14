@@ -165,3 +165,11 @@ html { scroll-behavior: smooth; scroll-padding-top: 76px; }
 @media (min-width: 860px) { .s-cartas { grid-template-columns: repeat(3, 1fr); } }
 
 .s-nota-form { font-size: 14px !important; color: var(--s-suave); margin: 0 !important; }
+
+/* Páginas legales (/terminos) */
+.s-legal h2 { font-size: 22px; margin: 30px 0 10px; }
+.s-legal p, .s-legal li { line-height: 1.65; }
+.s-legal ul, .s-legal ol { padding-left: 22px; margin: 8px 0 12px; }
+.s-legal li { margin-bottom: 8px; }
+.s-legal p a { display: inline-block; padding: 14px 2px; margin: -14px 0; }
+.s-nota-legal { color: #4A3A68; font-size: 14px; margin: 8px 0 14px; }

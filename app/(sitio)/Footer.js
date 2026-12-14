@@ -1,5 +1,6 @@
-import { APERTURA } from "./config";
+import { APERTURA, BORRADOR } from "./config";
 import { MI_PEDIDO } from "../../brand/links";
+import { PROVEEDOR_NOMBRE, DOMICILIO, CORREO } from "../../brand/proveedor";
 
 export default function Footer() {
   return (
@@ -16,7 +17,10 @@ export default function Footer() {
           <a href="/terminos">Términos y condiciones</a>
           <a href="/privacidad">Aviso de privacidad</a>
         </nav>
-        <p className="s-footer-pie">© photopoema · <a href="mailto:info@photopoema.com">info@photopoema.com</a></p>
+        <p className="s-footer-pie">
+          photopoema · {PROVEEDOR_NOMBRE}, persona física con actividad empresarial · <a href={`mailto:${CORREO}`}>{CORREO}</a>
+          {DOMICILIO ? <> · {DOMICILIO}</> : BORRADOR ? <> · [DOMICILIO_CONSTANCIA]</> : null}
+        </p>
       </div>
     </footer>
   );

@@ -173,3 +173,5 @@ html { scroll-behavior: smooth; scroll-padding-top: 76px; }
 .s-legal li { margin-bottom: 8px; }
 .s-legal p a { display: inline-block; padding: 14px 2px; margin: -14px 0; }
 .s-nota-legal { color: #4A3A68; font-size: 14px; margin: 8px 0 14px; }
+
+.s-carta-nota { font-size: 14px; color: var(--s-suave); margin-top: 6px; }

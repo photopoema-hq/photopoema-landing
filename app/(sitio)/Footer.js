@@ -1,6 +1,6 @@
-import { APERTURA, BORRADOR } from "./config";
+import { APERTURA } from "./config";
 import { MI_PEDIDO } from "../../brand/links";
-import { PROVEEDOR_NOMBRE, DOMICILIO, CORREO } from "../../brand/proveedor";
+import { PROVEEDOR_NOMBRE, DOMICILIO, CORREO, TELEFONO, TEL_HREF, HORARIO, ES_VISTA_PREVIA } from "../../brand/proveedor";
 
 export default function Footer() {
   return (
@@ -19,8 +19,10 @@ export default function Footer() {
         </nav>
         <p className="s-footer-pie">
           photopoema · {PROVEEDOR_NOMBRE}, persona física con actividad empresarial · <a href={`mailto:${CORREO}`}>{CORREO}</a>
-          {DOMICILIO ? <> · {DOMICILIO}</> : BORRADOR ? <> · [DOMICILIO_CONSTANCIA]</> : null}
+          {TELEFONO ? <> · <a href={TEL_HREF}>{TELEFONO}</a> (llamadas y WhatsApp)</> : ES_VISTA_PREVIA ? <> · [TELEFONO_ATENCION]</> : null}
+          {DOMICILIO ? <> · {DOMICILIO}</> : ES_VISTA_PREVIA ? <> · [DOMICILIO_CONSTANCIA]</> : null}
         </p>
+        {HORARIO && TELEFONO ? <p className="s-footer-pie">Horario de atención: {HORARIO}</p> : null}
       </div>
     </footer>
   );

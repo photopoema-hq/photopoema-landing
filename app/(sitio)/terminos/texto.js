@@ -8,7 +8,7 @@ export const ACTUALIZACION = "[fecha de publicación]";
 
 export const SECCIONES = [
   { t: "1. Quién te vende y cómo usar estos términos", b: [
-    { p: "photopoema es una marca operada por **[nombre completo del responsable: Vladimir decide dónde se muestra]**, persona física con actividad empresarial (en adelante, \"photopoema\", \"nosotros\"), con domicilio en [domicilio de la constancia de situación fiscal, se completa al publicar]. Contacto: info@photopoema.com [y número de WhatsApp por definir]. Sitio: photopoema.com." },
+    { p: "photopoema es una marca operada por **[nombre completo del responsable: Vladimir decide dónde se muestra]**, persona física con actividad empresarial (en adelante, \"photopoema\", \"nosotros\"), con domicilio en [domicilio de la constancia de situación fiscal, se completa al publicar]. Contacto: info@photopoema.com. Sitio: photopoema.com." },
     { p: "Al usar el sitio, crear un diseño o hacer un pedido aceptas estos Términos y el Aviso de privacidad (photopoema.com/privacidad). Si no estás de acuerdo, no uses el sitio. Para comprar debes tener al menos 18 años y capacidad legal." },
   ]},
   { t: "2. Qué ofrecemos", b: [
@@ -37,7 +37,7 @@ export const SECCIONES = [
   { t: "6. Producción y entrega", b: [
     { ul: [
       "**Lotes.** Producimos en dos lotes por semana, **lunes y jueves**. Los pedidos pagados antes de las **12:00 h (hora de la Ciudad de México)** de ese día entran al lote; los demás pasan al siguiente. Cada lote tiene cupo limitado. **No prometemos una fecha de entrega** salvo que la confirmemos por escrito; cuando tu pieza esté lista acordamos contigo el día y la ventana de entrega.",
-      "**Entrega en persona (solo a la puerta).** Acordamos contigo un día y una **ventana de [3 horas]** por WhatsApp o correo. Esperamos [15 minutos] en el domicilio. Hacemos **hasta dos intentos de entrega** sin costo; si no logramos entregar por causa tuya, el tercer intento o una reprogramación tiene una tarifa que te avisamos antes de cobrarla [tarifa por definir]. Entregamos a la puerta del domicilio indicado, no dentro de inmuebles. **Entrega a un tercero** solo si lo autorizas por escrito antes. Al entregar te pedimos un código de entrega de 4 dígitos que te enviamos por correo, o una confirmación por escrito, como prueba de entrega. Te invitamos a revisar la pieza en ese momento.",
+      "**Entrega en persona (solo a la puerta).** Acordamos contigo un día y una **ventana de [3 horas]** por correo. Esperamos [15 minutos] en el domicilio. Hacemos **hasta dos intentos de entrega** sin costo; si no logramos entregar por causa tuya, el tercer intento o una reprogramación tiene una tarifa que te avisamos antes de cobrarla [tarifa por definir]. Entregamos a la puerta del domicilio indicado, no dentro de inmuebles. **Entrega a un tercero** solo si lo autorizas por escrito antes. Al entregar te pedimos un código de entrega de 4 dígitos que te enviamos por correo, o una confirmación por escrito, como prueba de entrega. Te invitamos a revisar la pieza en ese momento.",
       "**Paquetería (interior):** te enviaremos seguimiento por correo; el plazo depende de la paquetería.",
       "Debes dar una dirección correcta y completa. [Si el pedido no se puede entregar por dirección errónea o ausencia, podemos cobrar una nueva entrega.]",
       "El riesgo del producto pasa a ti cuando lo recibes y lo revisas en la dirección indicada. Antes de ese momento, la reposición de una pieza dañada es responsabilidad de photopoema.",

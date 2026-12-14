@@ -23,7 +23,7 @@ export default function Contacto() {
             <h2>Teléfono y WhatsApp</h2>
             <p><a href={TEL_HREF}>Llamar al {TELEFONO}</a></p>
             <p><a href={WA_HREF} target="_blank" rel="noopener noreferrer">Escribir por WhatsApp</a></p>
-            {HORARIO ? <p className="s-carta-nota">{HORARIO.charAt(0).toUpperCase() + HORARIO.slice(1)}.</p> : null}
+            {HORARIO ? <p className="s-carta-nota">Atención personalizada: {HORARIO}.</p> : null}
           </div>
         ) : ES_VISTA_PREVIA ? (
           <div className="s-carta"><h2>Teléfono y WhatsApp</h2><p>[TELEFONO_ATENCION]</p></div>

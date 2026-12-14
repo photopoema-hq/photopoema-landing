@@ -1,5 +1,5 @@
 import Borrador from "../Borrador";
-import { APERTURA } from "../config";
+import { DATOS_LEGALES, ES_VISTA_PREVIA } from "../../../brand/proveedor";
 import { VERSION, APROBADO, ACTUALIZACION, SECCIONES } from "./texto";
 
 export const metadata = {
@@ -10,8 +10,13 @@ export const metadata = {
 };
 
 // **negritas** → <strong>. El texto vive en ./texto.js para sustituirlo cuando el abogado lo apruebe.
+// {{TELEFONO}} etc. se rellenan con las variables de entorno. En vista previa, un dato vacío se ve como [TELEFONO].
+function rellena(texto) {
+  return texto.replace(/\{\{(\w+)\}\}/g, (_, k) => DATOS_LEGALES[k] || (ES_VISTA_PREVIA ? `[${k}]` : "\u0000"));
+}
+
 function Inline({ texto }) {
-  return texto.split("**").map((t, i) => (i % 2 ? <strong key={i}>{t}</strong> : <span key={i}>{t}</span>));
+  return rellena(texto).split("**").map((t, i) => (i % 2 ? <strong key={i}>{t}</strong> : <span key={i}>{t}</span>));
 }
 
 function Bloque({ b }) {
@@ -22,8 +27,13 @@ function Bloque({ b }) {
 }
 
 export default function Terminos() {
-  // Seguridad: en modo apertura NO se muestra texto sin aprobación del abogado.
-  if (APERTURA && !APROBADO) {
+  // Seguridad: fuera de las vistas previas, el texto solo se muestra si está aprobado por el abogado
+  // y no falta ningún dato ({{...}} sin valor). Si no, se ve el aviso de revisión.
+  const textoCompleto = JSON.stringify(SECCIONES);
+  const faltan = /\{\{(\w+)\}\}/g;
+  const sinDato = [...textoCompleto.matchAll(faltan)].some((m) => !DATOS_LEGALES[m[1]]);
+  const puedeMostrar = ES_VISTA_PREVIA || (APROBADO && !sinDato);
+  if (!puedeMostrar) {
     return (
       <section className="s-sec s-sec-angosta">
         <h1>Términos y condiciones</h1>

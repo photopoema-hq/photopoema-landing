@@ -8,7 +8,7 @@ export const ACTUALIZACION = "[fecha de publicación]";
 
 export const SECCIONES = [
   { t: "1. Quién te vende y cómo usar estos términos", b: [
-    { p: "photopoema es una marca operada por **Vladimir Alcides Diana Zavala**, persona física con actividad empresarial (en adelante, \"photopoema\", \"nosotros\"), con domicilio en [domicilio de la constancia de situación fiscal, se completa al publicar]. Contacto: info@photopoema.com [y número de WhatsApp por definir]. Sitio: photopoema.com." },
+    { p: "photopoema es una marca operada por **[nombre completo del responsable: Vladimir decide dónde se muestra]**, persona física con actividad empresarial (en adelante, \"photopoema\", \"nosotros\"), con domicilio en [domicilio de la constancia de situación fiscal, se completa al publicar]. Contacto: info@photopoema.com [y número de WhatsApp por definir]. Sitio: photopoema.com." },
     { p: "Al usar el sitio, crear un diseño o hacer un pedido aceptas estos Términos y el Aviso de privacidad (photopoema.com/privacidad). Si no estás de acuerdo, no uses el sitio. Para comprar debes tener al menos 18 años y capacidad legal." },
   ]},
   { t: "2. Qué ofrecemos", b: [

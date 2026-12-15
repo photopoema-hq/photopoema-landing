@@ -1,0 +1,21 @@
+.sv { max-width: 720px; margin: 0 auto; padding: 36px 22px 32px; color: var(--indigo); }
+.sv-marca { display: flex; align-items: center; gap: 12px; text-decoration: none; margin-bottom: 36px; }
+.sv-marca .pluma { width: 40px; }
+.sv-marca .wordmark { font-size: 24px; }
+.sv h1 { font-weight: 600; font-size: clamp(28px, 7vw, 42px); line-height: 1.12; letter-spacing: -0.02em; margin: 0 0 14px; }
+.sv h2 { font-weight: 600; font-size: clamp(21px, 5vw, 26px); line-height: 1.2; letter-spacing: -0.01em; margin: 40px 0 12px; }
+.sv h3 { font-weight: 600; font-size: 17px; margin: 0 0 4px; }
+.sv p, .sv li { font-size: 16px; line-height: 1.6; color: var(--texto-suave); margin: 0 0 12px; }
+.sv .sv-lead { font-size: clamp(17px, 4.4vw, 20px); color: var(--indigo); }
+.sv .filete { width: 96px; margin: 0 0 22px; }
+.sv ul { padding-left: 20px; margin: 0 0 12px; }
+.sv-pasos { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; counter-reset: paso; }
+.sv-pasos li { background: var(--hueso); border-radius: 20px; padding: 16px 18px 16px 68px; position: relative; counter-increment: paso; margin: 0; }
+.sv-pasos li::before { content: counter(paso); position: absolute; left: 18px; top: 16px; width: 36px; height: 36px; border-radius: 50%; background: var(--violeta); color: #fff; font-weight: 600; display: grid; place-items: center; }
+.sv-pasos p { margin: 0; }
+.sv-contacto { background: var(--hueso); border-radius: 20px; padding: 18px 20px; }
+.sv-contacto p:last-child { margin-bottom: 0; }
+.sv a:not(.sv-marca) { color: var(--violeta); font-weight: 600; text-underline-offset: 3px; display: inline-block; padding: 12px 2px; margin: -12px 0; }
+.sv-pie { margin-top: 44px; padding-top: 18px; border-top: 1px solid #E3DDF0; }
+.sv-pie p { font-size: 13px; line-height: 1.6; color: var(--texto-suave); }
+.sv-pie a { font-weight: 500 !important; }

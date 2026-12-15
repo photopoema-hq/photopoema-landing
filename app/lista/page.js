@@ -37,7 +37,7 @@ export default function ListaDeEspera() {
           <p>
             photopoema · {PROVEEDOR_NOMBRE}, persona física con actividad empresarial · <a href={`mailto:${CORREO}`}>{CORREO}</a>{TELEFONO ? <> · <a href={TEL_HREF}>{TELEFONO}</a> (llamadas y WhatsApp){HORARIO ? <>. Atención personalizada: {HORARIO}</> : null}</> : null}{DOMICILIO ? <> · {DOMICILIO}</> : null}
             <br />
-            <a href="/privacidad">Aviso de privacidad</a>
+            <a href="/servicio">Qué hacemos</a> · <a href="/privacidad">Aviso de privacidad</a>
           </p>
         </footer>
       </main>

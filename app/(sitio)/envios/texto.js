@@ -23,7 +23,7 @@ export const SECCIONES = [
     "t": "Entrega en persona",
     "b": [
       {
-        "p": "Entregamos nosotros mismos, en tu puerta, en la Ciudad de México."
+        "p": "Entregamos nosotros mismos, en tu puerta, en la Ciudad de México y en Nezahualcóyotl, Estado de México."
       },
       {
         "tabla": {
@@ -38,7 +38,7 @@ export const SECCIONES = [
             ],
             [
               "B",
-              "El costo se muestra antes de pagar"
+              "$90 por pedido, IVA incluido. Incluye Nezahualcóyotl. Lo ves antes de pagar"
             ]
           ]
         }

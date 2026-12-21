@@ -1,7 +1,7 @@
 import { PIE } from "./config";
 import { CORREO } from "../../brand/proveedor";
 
-// Sin nombre, domicilio ni teléfono: esos datos van solo en /terminos (y teléfono y horario en /contacto y /envios).
+// Sin nombre, domicilio ni teléfono: esos datos van solo en /terminos y /privacidad (y teléfono y horario en /contacto y /envios).
 export default function Footer() {
   return (
     <footer className="s-footer">

@@ -91,6 +91,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 76px; }
 
 /* Páginas legales (/terminos) */
 .s-legal h2 { font-size: 22px; margin: 30px 0 10px; }
+.s-legal h3 { margin: 22px 0 8px; }
 .s-legal p, .s-legal li { line-height: 1.65; }
 .s-legal ul, .s-legal ol { padding-left: 22px; margin: 8px 0 12px; }
 .s-legal li { margin-bottom: 8px; }

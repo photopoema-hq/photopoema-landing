@@ -1,7 +1,6 @@
 // Texto final de A-027 (21-dic-2026). Datos del proveedor: {{VARIABLE}}, se sustituyen al mostrar (ver ../Texto.js).
-// APROBADO pasa a true solo con el sí de Vladimir y con las cuatro variables llenas en Vercel.
-// En false (o si falta un dato), producción muestra un aviso de "en revisión" en lugar del texto.
-export const APROBADO = false;
+// Aprobado por Vladimir el 21-dic-2026. Si falta un dato del proveedor, la página muestra "en revisión" en lugar del texto.
+export const APROBADO = true;
 export const TITULO = "Términos y Condiciones de photopoema";
 export const VERSION = "Versión 1.0 · Última actualización: 21 de diciembre de 2026";
 
@@ -46,7 +45,7 @@ export const SECCIONES = [
         "ul": [
           "Los precios están en pesos mexicanos e incluyen IVA. Si pides factura, el IVA aparece desglosado en ella.",
           "El precio que ves antes de pagar es el total que pagas. No hay cargos ocultos ni comisión por pagar con tarjeta.",
-          "**Entrega en persona en la Ciudad de México.** En la zona A, la entrega local está incluida en el precio. En la zona B, la entrega tiene un costo fijo, con IVA incluido, que se suma al precio; el costo se muestra antes de pagar. Tu código postal te indica la zona: escríbelo en el carrito antes de pagar.",
+          "**Entrega en persona en la Ciudad de México.** En la zona A, la entrega local está incluida en el precio. En la zona B, la entrega tiene un costo fijo de $90, con IVA incluido, que se suma al precio y se muestra antes de que pagues. Tu código postal te indica la zona: escríbelo en el carrito antes de pagar.",
           "**Fuera de las zonas A y B.** Por ahora no entregamos en otras zonas. Si tu código postal está fuera de ellas, el sitio no te permite pagar y puedes dejarnos tu correo para avisarte cuando lleguemos.",
           "Podemos cambiar precios en cualquier momento; el cambio no afecta pedidos ya confirmados."
         ]

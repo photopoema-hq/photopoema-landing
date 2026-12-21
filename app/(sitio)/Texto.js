@@ -34,6 +34,7 @@ function Inline({ texto }) {
 
 function Bloque({ b }) {
   if (b.p) return <p><Inline texto={b.p} /></p>;
+  if (b.h3) return <h3>{b.h3}</h3>;
   if (b.ul) return <ul>{b.ul.map((x) => <li key={x}><Inline texto={x} /></li>)}</ul>;
   if (b.ol) return <ol>{b.ol.map((x) => <li key={x}><Inline texto={x} /></li>)}</ol>;
   if (b.letras) return <ol type="a">{b.letras.map((x) => <li key={x}><Inline texto={x} /></li>)}</ol>;

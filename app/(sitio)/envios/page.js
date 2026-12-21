@@ -4,9 +4,9 @@ import { INTRO, SECCIONES, TITULO } from "./texto";
 
 export const metadata = {
   title: "Envíos y entrega · photopoema",
-  description: "Cómo llega tu pieza: producción en lotes pequeños y entrega en persona en la Ciudad de México.",
+  description: "Cómo llega tu pieza: producción en lotes pequeños y entrega en persona en la Ciudad de México y Nezahualcóyotl.",
   alternates: { canonical: "/envios" },
-  openGraph: { title: "Envíos y entrega · photopoema", description: "Lotes pequeños y entrega en persona en la Ciudad de México.", url: "/envios", type: "website", images: ["/og.png"] },
+  openGraph: { title: "Envíos y entrega · photopoema", description: "Lotes pequeños y entrega en persona en la Ciudad de México y Nezahualcóyotl.", url: "/envios", type: "website", images: ["/og.png"] },
 };
 
 export default function Envios() {

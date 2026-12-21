@@ -1,0 +1,111 @@
+/* Páginas de la tienda. Tokens del handoff A-008 v2.7.1 (paleta, tipografía, espaciados 8/12/18/28/40/56/64). */
+.s-saltar { position: absolute; left: -999px; top: 8px; background: #fff; padding: 10px 14px; border-radius: 8px; z-index: 100; }
+.s-saltar:focus { left: 8px; }
+
+/* Encabezado */
+.s-header { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--s-borde); }
+.s-header-in { max-width: 1120px; margin: 0 auto; padding: 10px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.s-logo { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; font-weight: 600; font-size: 20px; color: var(--s-primario); min-height: 44px; white-space: nowrap; }
+.s-logo img { display: block; height: 32px; width: auto; }
+.s-nav { display: none; gap: 28px; }
+.s-nav a { color: var(--s-oscuro); text-decoration: none; font-weight: 500; font-size: 15px; padding: 12px 0; min-height: 44px; display: inline-flex; align-items: center; }
+.s-nav a:hover { color: var(--s-acento); }
+.s-header-cta { display: flex; align-items: center; gap: 12px; white-space: nowrap; }
+@media (min-width: 860px) { .s-nav { display: flex; } }
+
+/* Botones */
+.s-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 28px; border-radius: 14px; background: var(--s-primario); color: #fff; font: 600 16px/1 var(--sans); text-decoration: none; border: 0; cursor: pointer; transition: background .15s; }
+.s-btn:hover { background: #4A1B97; }
+.s-btn-chico { min-height: 44px; padding: 0 20px; font-size: 15px; border-radius: 12px; white-space: nowrap; }
+.s-btn:focus-visible, .s-nav a:focus-visible, .s-footer a:focus-visible, .s-logo:focus-visible { outline: 3px solid var(--s-acento); outline-offset: 2px; }
+
+/* Secciones */
+.s-sec { max-width: 1120px; margin: 0 auto; padding: 56px 20px; }
+.s-sec-angosta { max-width: 760px; }
+.s-sec h1, .s-sec h2, .s-sec h3 { font-weight: 500; letter-spacing: -.02em; margin: 0; color: var(--s-oscuro); }
+.s-sec h1 { font-size: 32px; line-height: 1.1; }
+.s-sec h2 { font-size: 26px; line-height: 1.2; margin-bottom: 18px; }
+.s-sec h3 { font-size: 19px; line-height: 1.3; letter-spacing: -.01em; margin-bottom: 8px; }
+.s-sec p { font-size: 16px; line-height: 1.55; color: var(--s-suave); margin: 0 0 12px; }
+.s-lead { font-size: 16px; line-height: 1.55; }
+@media (min-width: 860px) { .s-sec { padding: 64px 28px; } .s-sec h1 { font-size: 52px; } .s-sec h2 { font-size: 34px; } .s-lead { font-size: 19px !important; } }
+
+/* Pasos */
+.s-pasos { display: grid; gap: 12px; list-style: none; padding: 0; margin: 0; counter-reset: paso; }
+.s-pasos li { background: var(--s-crema); border-radius: 24px; padding: 18px 20px 18px 72px; position: relative; counter-increment: paso; }
+.s-pasos li::before { content: counter(paso); position: absolute; left: 20px; top: 18px; width: 36px; height: 36px; border-radius: 50%; background: var(--s-primario); color: #fff; font-weight: 600; display: grid; place-items: center; }
+.s-pasos h3 { margin-bottom: 4px; }
+.s-pasos p { margin: 0; }
+@media (min-width: 860px) { .s-pasos { grid-template-columns: repeat(5, 1fr); } .s-pasos li { padding: 72px 18px 20px; } .s-pasos li::before { left: 18px; top: 20px; } }
+
+/* Preguntas */
+.s-faq details { border-bottom: 1px solid var(--s-borde); }
+.s-faq summary { cursor: pointer; min-height: 56px; display: flex; align-items: center; justify-content: space-between; gap: 16px; font-weight: 500; font-size: 17px; color: var(--s-oscuro); list-style: none; padding: 8px 0; }
+.s-faq summary::-webkit-details-marker { display: none; }
+.s-faq summary::after { content: "+"; font-size: 24px; color: var(--s-primario); flex: 0 0 auto; }
+.s-faq details[open] summary::after { content: "−"; }
+.s-faq summary:focus-visible { outline: 3px solid var(--s-acento); outline-offset: 2px; border-radius: 6px; }
+.s-faq .s-resp { padding: 0 0 16px; }
+
+/* Tabla de zonas */
+.s-tabla { width: 100%; border-collapse: collapse; font-size: 15px; margin: 12px 0 18px; }
+.s-tabla th, .s-tabla td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--s-borde); color: var(--s-suave); }
+.s-tabla th { color: var(--s-oscuro); font-weight: 600; }
+
+/* Pie */
+.s-footer { background: var(--s-crema); margin-top: 28px; }
+.s-footer-in { max-width: 1120px; margin: 0 auto; padding: 40px 20px 28px; text-align: center; }
+.s-footer-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 20px; }
+.s-footer-nav a { color: var(--s-oscuro); font-size: 15px; min-height: 44px; display: inline-flex; align-items: center; }
+.s-footer-pie { font-size: 14px; color: var(--s-suave); margin: 12px 0 0; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* Enlaces: objetivo táctil >= 44 px (en texto corrido se amplía con relleno sin mover la línea) */
+.s-sec p a:not(.s-btn), .s-legal li a, .s-legal td a, .s-footer-pie a { padding: 14px 0; color: var(--s-primario); font-weight: 600; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.s-sec p a:not(.s-btn):focus-visible, .s-footer-pie a:focus-visible { outline: 3px solid var(--s-acento); outline-offset: 2px; border-radius: 4px; }
+.s-pasos p a { display: inline-flex; align-items: center; min-height: 44px; }
+.s-solo-lector { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Contacto */
+.s-form { display: grid; gap: 18px; margin-top: 28px; }
+.s-campo { display: grid; gap: 6px; }
+.s-campo label { font-weight: 600; font-size: 15px; color: var(--s-oscuro); }
+.s-campo .s-op { font-weight: 400; color: var(--s-suave); }
+.s-campo input, .s-campo textarea { font: 400 16px/1.4 var(--sans); padding: 12px 14px; min-height: 48px; border: 1px solid var(--s-borde2); border-radius: 12px; background: #fff; color: var(--s-oscuro); width: 100%; box-sizing: border-box; }
+.s-campo textarea { min-height: 140px; resize: vertical; }
+.s-campo input:focus-visible, .s-campo textarea:focus-visible { outline: 3px solid var(--s-acento); outline-offset: 1px; }
+.s-campo [aria-invalid="true"] { border-color: #B3261E; }
+.s-err { color: #B3261E; font-size: 14px; margin: 0 !important; }
+.s-aviso-ok { background: #EAF6EE; border: 1px solid #A8D5B5; color: #1B5E32; border-radius: 14px; padding: 16px 18px; font-size: 16px; }
+.s-aviso-err { background: #FDECEA; border: 1px solid #F2B8B5; color: #8C1D18; border-radius: 14px; padding: 14px 16px; font-size: 15px; }
+.s-cartas { display: grid; gap: 12px; margin-top: 40px; }
+.s-carta { background: var(--s-crema); border-radius: 20px; padding: 18px 20px; }
+.s-carta h2 { font-size: 17px !important; margin: 0 0 4px !important; }
+.s-carta p { margin: 0; font-size: 15px; }
+.s-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+@media (min-width: 860px) { .s-cartas { grid-template-columns: repeat(2, 1fr); } }
+
+.s-nota-form { font-size: 14px !important; color: var(--s-suave); margin: 0 !important; }
+
+/* Páginas legales (/terminos) */
+.s-legal h2 { font-size: 22px; margin: 30px 0 10px; }
+.s-legal h3 { margin: 22px 0 8px; }
+.s-legal p, .s-legal li { line-height: 1.65; }
+.s-legal ul, .s-legal ol { padding-left: 22px; margin: 8px 0 12px; }
+.s-legal li { margin-bottom: 8px; }
+.s-sec .s-nota-legal { font-size: 14px; margin: 14px 0; }
+
+.s-carta-nota { font-size: 14px; color: var(--s-suave); margin-top: 6px; }
+
+/* Textos largos: la lista toma el tamaño del párrafo; en celular cada fila de la tabla es una ficha */
+.s-legal li { font-size: 16px; color: var(--s-suave); }
+.s-legal h1 { overflow-wrap: break-word; }
+@media (max-width: 599px) {
+  .s-tabla thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .s-tabla, .s-tabla tbody, .s-tabla tr, .s-tabla td { display: block; }
+  .s-tabla tr { border: 1px solid var(--s-borde); border-radius: 14px; padding: 10px 14px; margin-bottom: 12px; }
+  .s-tabla td { border: 0; padding: 5px 0; line-height: 1.5; }
+  .s-tabla td::before { content: attr(data-t); display: block; font-size: 13px; font-weight: 600; color: var(--s-oscuro); }
+}

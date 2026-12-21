@@ -15,7 +15,7 @@ export const SECCIONES = [
     "t": "Fecha estimada de entrega",
     "b": [
       {
-        "p": "El sitio no te promete una fecha de entrega al pagar. Cuando aprobamos tu diseño para producción, te confirmamos por correo o WhatsApp una fecha estimada de entrega. Es una estimación, no una promesa. Cuando tu pieza esté lista, te escribimos para acordar contigo el día y una ventana horaria de entrega. Si hay retraso, consulta la página de Garantía: tienes derecho a reembolso."
+        "p": "El sitio no te promete una fecha de entrega al pagar. Cuando aprobamos tu diseño para producción, te confirmamos por correo o teléfono una fecha estimada de entrega. Es una estimación, no una promesa. Cuando tu pieza esté lista, te escribimos para acordar contigo el día y una ventana horaria de entrega. Si hay retraso, consulta la página de Garantía: tienes derecho a reembolso."
       }
     ]
   },
@@ -51,7 +51,7 @@ export const SECCIONES = [
       },
       {
         "ul": [
-          "Acordamos contigo una ventana horaria de 3 horas por WhatsApp o correo.",
+          "Acordamos contigo una ventana horaria de 3 horas por teléfono o correo.",
           "Esperamos 15 minutos en la puerta.",
           "Hacemos hasta dos intentos sin costo. Si por causa tuya no logramos entregar, acordamos contigo una nueva fecha, sin costo en esta etapa de lanzamiento.",
           "Entregamos en la puerta del domicilio que nos diste, no dentro del inmueble.",

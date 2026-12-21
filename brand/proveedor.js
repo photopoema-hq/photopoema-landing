@@ -17,7 +17,6 @@ const nacional = digitos.length === 12 && digitos.startsWith("52") ? digitos.sli
 const telefonoOk = nacional.length === 10;
 export const TELEFONO = telefonoOk ? `${nacional.slice(0, 2)} ${nacional.slice(2, 6)} ${nacional.slice(6)}` : "";
 export const TEL_HREF = telefonoOk ? `tel:+52${nacional}` : "";
-export const WA_HREF = telefonoOk ? `https://wa.me/52${nacional}` : "";
 
 // Valores que sustituyen a {{RESPONSABLE}}, {{DOMICILIO_CONSTANCIA}}, {{TELEFONO_ATENCION}} y {{HORARIO_ATENCION}}.
 export const DATOS_LEGALES = {

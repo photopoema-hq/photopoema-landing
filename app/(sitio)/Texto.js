@@ -7,7 +7,7 @@ import { DATOS_LEGALES } from "../../brand/proveedor";
 export function rellena(texto) {
   const base = DATOS_LEGALES.TELEFONO_ATENCION
     ? texto
-    : texto.replace(/ y \{\{TELEFONO_ATENCION\}\}( \(llamadas y WhatsApp\))?/g, "");
+    : texto.replace(/ y \{\{TELEFONO_ATENCION\}\}( \(llamadas\))?/g, "");
   if (!base.includes("{{")) return base;
   return base
     .split(/(?<=\.)\s+/)

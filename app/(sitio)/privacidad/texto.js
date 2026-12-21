@@ -8,7 +8,7 @@ export const SECCIONES = [
     "t": "1. Quién es el responsable",
     "b": [
       {
-        "p": "{{RESPONSABLE}}, que opera photopoema, es responsable del tratamiento de tus datos personales. Domicilio: {{DOMICILIO_CONSTANCIA}}. Contacto: info@photopoema.com y {{TELEFONO_ATENCION}} (llamadas y WhatsApp; {{HORARIO_ATENCION}})."
+        "p": "{{RESPONSABLE}}, que opera photopoema, es responsable del tratamiento de tus datos personales. Domicilio: {{DOMICILIO_CONSTANCIA}}. Contacto: info@photopoema.com y {{TELEFONO_ATENCION}} (llamadas; {{HORARIO_ATENCION}})."
       }
     ]
   },

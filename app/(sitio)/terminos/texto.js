@@ -9,7 +9,7 @@ export const SECCIONES = [
     "t": "1. Quién te vende y cómo usar estos términos",
     "b": [
       {
-        "p": "photopoema es una marca operada por {{RESPONSABLE}} (en adelante, \"photopoema\" o \"nosotros\"), con domicilio en {{DOMICILIO_CONSTANCIA}}. Contacto: info@photopoema.com y {{TELEFONO_ATENCION}} (llamadas y WhatsApp). Atención personalizada: {{HORARIO_ATENCION}}. Puedes hacer tu pedido en el sitio a cualquier hora, todos los días. Sitio: photopoema.com."
+        "p": "photopoema es una marca operada por {{RESPONSABLE}} (en adelante, \"photopoema\" o \"nosotros\"), con domicilio en {{DOMICILIO_CONSTANCIA}}. Contacto: info@photopoema.com y {{TELEFONO_ATENCION}} (llamadas). Atención personalizada: {{HORARIO_ATENCION}}. Puedes hacer tu pedido en el sitio a cualquier hora, todos los días. Sitio: photopoema.com."
       },
       {
         "p": "Al usar el sitio, crear un diseño o hacer un pedido aceptas estos Términos y el Aviso de privacidad (photopoema.com/privacidad). Si no estás de acuerdo, no uses el sitio. Para comprar debes tener al menos 18 años y capacidad legal."
@@ -33,7 +33,7 @@ export const SECCIONES = [
           "Revisas la vista previa. Tú eres responsable de revisar ortografía, nombres, fechas, recorte y calidad de la imagen. Si la resolución es baja te lo advertimos, pero la decisión de continuar es tuya.",
           "Marcas las casillas de declaración y de aceptación (ver cláusula 8) y pagas.",
           "Te enviamos un correo de confirmación. El contrato queda celebrado cuando recibes esa confirmación y se acredita el pago.",
-          "Cuando aprobamos tu diseño para producción, te confirmamos por correo o WhatsApp la fecha estimada de entrega."
+          "Cuando aprobamos tu diseño para producción, te confirmamos por correo o teléfono la fecha estimada de entrega."
         ]
       }
     ]
@@ -66,9 +66,9 @@ export const SECCIONES = [
       {
         "ul": [
           "**Producción por lotes.** Producimos en lotes pequeños, con cupo limitado. No tenemos días de corte fijos: te avisamos por correo cuando tu pedido entra a producción. Si el lote está lleno, te avisamos y tu pedido entra al siguiente.",
-          "**Fecha estimada de entrega.** El sitio no te promete una fecha de entrega al pagar. Cuando aprobamos tu diseño para producción, te confirmamos por correo o WhatsApp una fecha estimada de entrega. Es una estimación, no una promesa. Si hay retraso, aplica lo que dice la cláusula 7.6. Cuando tu pieza esté lista acordamos contigo el día y la ventana horaria de entrega.",
+          "**Fecha estimada de entrega.** El sitio no te promete una fecha de entrega al pagar. Cuando aprobamos tu diseño para producción, te confirmamos por correo o teléfono una fecha estimada de entrega. Es una estimación, no una promesa. Si hay retraso, aplica lo que dice la cláusula 7.6. Cuando tu pieza esté lista acordamos contigo el día y la ventana horaria de entrega.",
           "**Aviso de temporada.** Los pedidos del lote 1 no tienen garantía de entrega antes del 25 de diciembre. Lo mismo aplica a cualquier pedido hecho en diciembre de 2026.",
-          "**Entrega en persona (solo a la puerta).** Acordamos contigo un día y una ventana horaria de 3 horas por WhatsApp o correo. Esperamos 15 minutos en el domicilio. Hacemos hasta dos intentos de entrega sin costo; si por causa tuya no logramos entregar, acordamos contigo una nueva fecha, sin costo en esta etapa de lanzamiento. Entregamos a la puerta del domicilio indicado, no dentro de inmuebles. Entrega a un tercero solo si lo autorizas por escrito antes. Como prueba de entrega te pedimos que firmes una hoja de entrega o, en su lugar, tomamos una foto de la pieza entregada (sin rostros ni fachada). Te invitamos a revisar la pieza en ese momento.",
+          "**Entrega en persona (solo a la puerta).** Acordamos contigo un día y una ventana horaria de 3 horas por teléfono o correo. Esperamos 15 minutos en el domicilio. Hacemos hasta dos intentos de entrega sin costo; si por causa tuya no logramos entregar, acordamos contigo una nueva fecha, sin costo en esta etapa de lanzamiento. Entregamos a la puerta del domicilio indicado, no dentro de inmuebles. Entrega a un tercero solo si lo autorizas por escrito antes. Como prueba de entrega te pedimos que firmes una hoja de entrega o, en su lugar, tomamos una foto de la pieza entregada (sin rostros ni fachada). Te invitamos a revisar la pieza en ese momento.",
           "Debes dar una dirección correcta y completa.",
           "El riesgo del producto pasa a ti cuando lo recibes y lo revisas en la dirección indicada. Antes de ese momento, la reposición de una pieza dañada es responsabilidad de photopoema."
         ]

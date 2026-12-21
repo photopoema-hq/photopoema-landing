@@ -45,7 +45,7 @@ export const SECCIONES = [
         "ul": [
           "Los precios están en pesos mexicanos e incluyen IVA. Si pides factura, el IVA aparece desglosado en ella.",
           "El precio que ves antes de pagar es el total que pagas. No hay cargos ocultos ni comisión por pagar con tarjeta.",
-          "**Entrega en persona en la Ciudad de México.** En la zona A, la entrega local está incluida en el precio. En la zona B, la entrega tiene un costo fijo de $90, con IVA incluido, que se suma al precio y se muestra antes de que pagues. Tu código postal te indica la zona: escríbelo en el carrito antes de pagar.",
+          "**Entrega en persona en la Ciudad de México y en Nezahualcóyotl, Estado de México.** En la zona A, la entrega local está incluida en el precio. En la zona B, la entrega tiene un costo fijo de $90, con IVA incluido, que se suma al precio y se muestra antes de que pagues. Tu código postal te indica la zona: escríbelo en el carrito antes de pagar.",
           "**Fuera de las zonas A y B.** Por ahora no entregamos en otras zonas. Si tu código postal está fuera de ellas, el sitio no te permite pagar y puedes dejarnos tu correo para avisarte cuando lleguemos.",
           "Podemos cambiar precios en cualquier momento; el cambio no afecta pedidos ya confirmados."
         ]

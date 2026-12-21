@@ -38,7 +38,7 @@ export const SECCIONES = [
             ],
             [
               "B",
-              "$90 por pedido, IVA incluido. Incluye Nezahualcóyotl. Lo ves antes de pagar"
+              "$90 por pedido, IVA incluido. Lo ves antes de pagar"
             ]
           ]
         }

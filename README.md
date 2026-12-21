@@ -15,6 +15,13 @@ Landing de una página con captura de leads. Es independiente de la app de venta
 | `IP_SALT` | Cadena aleatoria para el hash de IP |
 | `NEXT_PUBLIC_SITE_URL` | `https://photopoema.com` |
 | `MAIL_FROM` | `photopoema <info@photopoema.com>` |
+| `NEXT_PUBLIC_PROVEEDOR_NOMBRE` | Nombre completo del responsable (solo se ve en `/terminos`) |
+| `NEXT_PUBLIC_DOMICILIO_CONSTANCIA` | Domicilio (solo se ve en `/terminos`) |
+| `NEXT_PUBLIC_TELEFONO_ATENCION` | Teléfono de atención, 10 dígitos |
+| `NEXT_PUBLIC_HORARIO_ATENCION` | Horario de atención |
+| `CONTACTO_DESTINO` | Opcional: buzón que recibe el formulario de `/contacto` |
+
+Las `NEXT_PUBLIC_*` se leen al construir: después de cambiarlas hay que volver a desplegar.
 
 ## Base de datos
 Ejecuta `supabase/001_leads.sql` en el SQL Editor. RLS queda activado y sin políticas: nadie lee desde el cliente.
@@ -27,4 +34,4 @@ Solo activos: `select * from leads_export where estado = 'activo';`
 Por red: `select coalesce(utm_source, source) red, count(*) from leads group by 1 order by 2 desc;`
 
 ## Rutas
-`/` landing · `/privacidad` aviso (borrador, pendiente de revisión legal) · `/baja` confirmación · `POST /api/lead` · `GET|POST /api/baja?id=&t=`
+`/` landing · `/como-funciona` · `/garantia` · `/envios` · `/contacto` · `/terminos` · `/privacidad` aviso (borrador, pendiente de revisión legal) · `/baja` confirmación · `POST /api/lead` · `GET|POST /api/baja?id=&t=`

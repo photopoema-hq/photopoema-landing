@@ -1,5 +1,4 @@
 import FormularioContacto from "./FormularioContacto";
-import { TELEFONO, TEL_HREF, HORARIO } from "../../../brand/proveedor";
 
 export const metadata = {
   title: "Contacto · photopoema",
@@ -16,13 +15,11 @@ export default function Contacto() {
       <FormularioContacto />
       <div className="s-cartas">
         <div className="s-carta"><h2>Correo</h2><p><a href="mailto:info@photopoema.com">info@photopoema.com</a></p></div>
-        {TELEFONO ? (
-          <div className="s-carta">
-            <h2>Teléfono</h2>
-            <p><a href={TEL_HREF}>Llamar al {TELEFONO}</a></p>
-            {HORARIO ? <p className="s-carta-nota">Atención personalizada: {HORARIO}.</p> : null}
-          </div>
-        ) : null}
+        <div className="s-carta">
+          <h2>Atención personalizada</h2>
+          <p>Lunes a viernes de 10:00 a 18:00.</p>
+          <p className="s-carta-nota">Puedes hacer tu pedido en la tienda a cualquier hora, todos los días.</p>
+        </div>
       </div>
     </section>
   );

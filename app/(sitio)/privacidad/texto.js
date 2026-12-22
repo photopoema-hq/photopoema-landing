@@ -1,7 +1,7 @@
-// Texto final de A-027 (21-dic-2026). Datos del proveedor: {{VARIABLE}}, se sustituyen al mostrar (ver ../Texto.js).
-// Aviso v1.1. Las secciones 8 a 10 vienen del aviso v1.0 (el v1.1 no las trae).
+// Texto final de A-027 (22-dic-2026) y A-031 v2 (v1.3). Datos del proveedor: {{VARIABLE}}, se sustituyen al mostrar (ver ../Texto.js).
+// Aviso v1.3. Las secciones 8 a 10 vienen del aviso v1.0, y las dos últimas ideas de la 3, del v1.2 (se conservan hasta que 5.1 confirme).
 export const TITULO = "Aviso de privacidad de photopoema";
-export const VERSION = "Versión 1.1 · Última actualización: 21 de diciembre de 2026";
+export const VERSION = "Versión 1.3 · Última actualización: 22 de diciembre de 2026";
 
 export const SECCIONES = [
   {
@@ -16,7 +16,16 @@ export const SECCIONES = [
     "t": "2. Para qué usamos tus datos",
     "b": [
       {
-        "p": "**Para tu pedido (necesarias):** crear tu pieza con tu foto y tu texto, imprimirla y enmarcarla, cobrar, entregarla, facturarla si la solicitas, y atender garantías, revocaciones y dudas. **Para avisarte del lanzamiento y de photopoema (si lo aceptaste):** enviarte mensajes por correo o WhatsApp; puedes pedir la baja respondiendo NO o con el enlace de baja, y la baja se respeta. **Mejorar el sitio:** estadísticas del uso del sitio, de forma agregada."
+        "p": "**Para tu pedido (necesarias):** crear tu pieza con tu foto y tu texto, imprimirla y enmarcarla, cobrar, entregarla, facturarla si la solicitas, y atender garantías, revocaciones y dudas."
+      },
+      {
+        "p": "**Para darte y validar tu descuento (si recibes un código):** ligamos tu código personal a tu nombre o contacto para comprobar que sea válido, que se use una sola vez y dentro de su vigencia. Si lo usas, guardamos el código y el descuento aplicado en tu pedido."
+      },
+      {
+        "p": "**Para avisarte del lanzamiento, enviarte tu código de descuento y novedades de photopoema (si lo aceptaste):** te escribimos por correo o por WhatsApp, de forma individual. Puedes pedir la baja respondiendo BAJA a ese mensaje, avisándonos, o con el enlace de baja del correo, y te eliminamos de inmediato."
+      },
+      {
+        "p": "**Mejorar el sitio:** estadísticas del uso del sitio, de forma agregada."
       }
     ]
   },
@@ -24,7 +33,7 @@ export const SECCIONES = [
     "t": "3. Qué datos tratamos",
     "b": [
       {
-        "p": "Nombre, correo, teléfono o WhatsApp, dirección de entrega y referencias para llegar, datos de facturación si los das, las fotografías y textos que subes, y datos técnicos del uso del sitio. **Tu foto puede mostrar datos sensibles** (por ejemplo, de salud o de creencias, o de menores de edad). Los usamos solo para producir y entregar tu pedido, y los tratamos con tu consentimiento expreso por medio de la casilla de la foto. No pedimos datos de tarjeta: el pago lo procesa Stripe."
+        "p": "Nombre, correo, teléfono o WhatsApp, dirección de entrega y referencias para llegar, datos de facturación si los das, las fotografías y textos que subes, el código de descuento que te damos y si lo usaste, y datos técnicos del uso del sitio. **Tu foto puede mostrar datos sensibles** (por ejemplo, de salud o de creencias, o de menores de edad). Los usamos solo para producir y entregar tu pedido, y los tratamos con tu consentimiento expreso por medio de la casilla de la foto. No pedimos datos de tarjeta: el pago lo procesa Stripe."
       }
     ]
   },
@@ -55,10 +64,10 @@ export const SECCIONES = [
             [
               "Personas de photopoema que entregan",
               "Nombre, teléfono, dirección y referencias, solo del pedido que van a entregar",
-              "Entregar en persona"
+              "Entregar en persona; acordamos el día y la ventana por correo y, si lo prefieres, por llamada"
             ],
             [
-              "Proveedores de tecnología (hospedaje y base de datos, envío de correos y estadísticas del sitio)",
+              "Proveedores de tecnología (hospedaje y base de datos, envío de correos y mensajes —correo y WhatsApp— y estadísticas del sitio)",
               "Los datos del sitio y de tu pedido",
               "Guardar y mostrar el sitio, y enviar correos"
             ]
@@ -104,7 +113,8 @@ export const SECCIONES = [
           "**Datos de ruta y de entrega:** se borran dentro de las 24 horas siguientes a la entrega.",
           "**Datos de facturación y de la operación:** el tiempo que exijan las leyes fiscales.",
           "**Lista de espera sin compra:** 12 meses desde tu registro o hasta que pidas la baja, lo que ocurra primero.",
-          "**Carritos sin pago:** 15 días."
+          "**Carritos sin pago:** 15 días.",
+          "**Código de descuento sin pedido:** si recibiste un código y no hiciste pedido, borramos tu contacto y tu código 30 días después de que venza su vigencia, salvo que sigas en la lista de espera. Si lo usaste, se conservan con tu pedido por el plazo que marca la ley para facturación (en general, 5 años)."
         ]
       }
     ]
@@ -127,7 +137,7 @@ export const SECCIONES = [
     "t": "7. Cambios a este aviso",
     "b": [
       {
-        "p": "Publicaremos los cambios en photopoema.com/privacidad con fecha y versión. Versión: 1.1. Fecha: 21 de diciembre de 2026."
+        "p": "Publicaremos los cambios en photopoema.com/privacidad con fecha y versión. Versión: 1.3. Fecha: 22 de diciembre de 2026."
       }
     ]
   },

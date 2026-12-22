@@ -1,6 +1,6 @@
-// Texto final de A-027 (21-dic-2026). Datos del proveedor: {{VARIABLE}}, se sustituyen al mostrar (ver ../Texto.js).
+// Texto final de A-027 (22-dic-2026). Datos del proveedor: {{VARIABLE}}, se sustituyen al mostrar (ver ../Texto.js).
 export const TITULO = "Si algo no es como lo esperabas";
-export const VERSION = "Versión 1.1 · Última actualización: 21 de diciembre de 2026";
+export const VERSION = "Versión 1.2 · Última actualización: 22 de diciembre de 2026";
 export const INTRO = "Queremos que tu pieza llegue perfecta. Si no, lo resolvemos.";
 
 export const SECCIONES = [
@@ -43,7 +43,7 @@ export const SECCIONES = [
     "t": "Si tu pieza se retrasa",
     "b": [
       {
-        "p": "La fecha de entrega que te confirmamos al aprobar tu diseño es estimada. Si pasan más de 5 días hábiles después de esa fecha (o del último día de la ventana que te confirmamos) y decides quedarte con tu pieza, puedes pedirnos por correo a info@photopoema.com el reembolso del 50 % del precio de la pieza que pagaste, sin incluir el costo de envío. Si pasan más de 10 días hábiles sin entregártela, puedes cancelar y te reembolsamos el 100 % de lo que pagaste, incluido el envío. Los retrasos de los talleres de impresión y enmarcado que participan en tu pedido cuentan como retrasos de photopoema. Lo anterior no aplica si el retraso se debe a ti (dirección incorrecta, no recibes la pieza o pides cambiar la fecha de entrega)."
+        "p": "Tu pedido debe estar listo para entregarse a más tardar 10 días hábiles después de que se acredite tu pago (el \"plazo de entrega\"). No cuentan los días en que esperamos algo de ti, por ejemplo que corrijas tu foto o confirmes tu dirección. Si pasan más de 5 días hábiles después del plazo de entrega (es decir, más de 15 días hábiles desde que se acreditó tu pago) y decides quedarte con tu pieza, puedes pedirnos por correo a info@photopoema.com el reembolso del 50 % del precio de la pieza que pagaste, sin incluir el costo de envío. Si pasan más de 10 días hábiles después del plazo de entrega (es decir, más de 20 desde tu pago) sin entregártela, puedes cancelar y te reembolsamos el 100 % de lo que pagaste, incluido el envío. Los retrasos de los talleres de impresión y enmarcado que participan en tu pedido cuentan como retrasos de photopoema. Lo anterior no aplica si el retraso se debe a ti (dirección incorrecta, no recibes la pieza o pides cambiar la fecha de entrega)."
       }
     ]
   },
@@ -95,14 +95,14 @@ export const SECCIONES = [
               "No aplica"
             ],
             [
-              "Retraso mayor a 5 días hábiles de la fecha confirmada y te quedas con la pieza",
+              "Pasan más de 5 días hábiles después del plazo de entrega (más de 15 desde tu pago) y te quedas con la pieza",
               "Reembolso del 50 % del precio de la pieza, sin envío, a solicitud por correo",
-              "Después de esos 5 días hábiles"
+              "Después de esos días"
             ],
             [
-              "Retraso mayor a 10 días hábiles sin entrega",
+              "Pasan más de 10 días hábiles después del plazo de entrega (más de 20 desde tu pago) sin entrega",
               "Cancelas con reembolso del 100 %, envío incluido",
-              "Después de esos 10 días hábiles"
+              "Después de esos días"
             ],
             [
               "Cambias de opinión tras recibirla",

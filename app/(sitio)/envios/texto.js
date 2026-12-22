@@ -1,21 +1,22 @@
-// Texto final de A-027 (21-dic-2026). Datos del proveedor: {{VARIABLE}}, se sustituyen al mostrar (ver ../Texto.js).
+// Texto final de A-027 (22-dic-2026). Datos del proveedor: {{VARIABLE}}, se sustituyen al mostrar (ver ../Texto.js).
 export const TITULO = "Cómo llega tu pieza";
-export const INTRO = "Tu pieza se hace con cuidado, en pequeños lotes. Así llega a ti.";
+export const VERSION = "Última actualización: 22 de diciembre de 2026";
+export const INTRO = "Tu pieza se hace con cuidado, en pequeñas cantidades. Así llega a ti.";
 
 export const SECCIONES = [
   {
     "t": "Cómo producimos",
     "b": [
       {
-        "p": "Producimos en lotes pequeños, con cupo limitado. No tenemos días de corte fijos: te avisamos por correo cuando tu pedido entra a producción. Si el lote está lleno, te avisamos y tu pedido entra al siguiente."
+        "p": "Producimos cada pedido bajo demanda, en cantidades pequeñas. Te avisamos por correo cuando tu pedido entra a producción."
       }
     ]
   },
   {
-    "t": "Fecha estimada de entrega",
+    "t": "Plazo de entrega",
     "b": [
       {
-        "p": "El sitio no te promete una fecha de entrega al pagar. Cuando aprobamos tu diseño para producción, te confirmamos por correo o teléfono una fecha estimada de entrega. Es una estimación, no una promesa. Cuando tu pieza esté lista, te escribimos para acordar contigo el día y una ventana horaria de entrega. Si hay retraso, consulta la página de Garantía: tienes derecho a reembolso."
+        "p": "El sitio no te promete un día de entrega. Tu pedido debe estar listo para entregarse a más tardar 10 días hábiles después de que se acredite tu pago. Cuando tu pieza esté lista, te escribimos para acordar contigo el día y una ventana horaria de entrega. Si nos pasamos del plazo, consulta la página de Garantía: tienes derecho a reembolso."
       }
     ]
   },
@@ -51,7 +52,7 @@ export const SECCIONES = [
       },
       {
         "ul": [
-          "Acordamos contigo una ventana horaria de 3 horas por teléfono o correo.",
+          "Acordamos contigo por correo una ventana horaria de 3 horas.",
           "Esperamos 15 minutos en la puerta.",
           "Hacemos hasta dos intentos sin costo. Si por causa tuya no logramos entregar, acordamos contigo una nueva fecha, sin costo en esta etapa de lanzamiento.",
           "Entregamos en la puerta del domicilio que nos diste, no dentro del inmueble.",
@@ -74,7 +75,7 @@ export const SECCIONES = [
     "t": "Temporada",
     "b": [
       {
-        "p": "Los pedidos del lote 1 no tienen garantía de entrega antes del 25 de diciembre. Lo mismo aplica a cualquier pedido hecho en diciembre de 2026."
+        "p": "Los pedidos hechos en diciembre de 2026 no tienen garantía de entrega antes del 25 de diciembre."
       }
     ]
   },

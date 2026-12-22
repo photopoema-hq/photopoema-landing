@@ -3,15 +3,6 @@ import { useEffect, useRef, useState } from "react";
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
-export function normalizaWhatsApp(v) {
-  const d = (v || "").replace(/\D/g, "");
-  if (!d) return "";
-  if (d.length === 10) return "+52" + d;
-  if (d.length === 12 && d.startsWith("52")) return "+" + d;
-  if (d.length === 13 && d.startsWith("521")) return "+52" + d.slice(3);
-  return null; // inválido
-}
-
 // Sugerencia de dominio mal escrito ("gmial.com" → "gmail.com"). Solo sugiere, nunca bloquea.
 const DOMINIOS = ["gmail.com", "hotmail.com", "outlook.com", "yahoo.com", "yahoo.com.mx", "icloud.com", "live.com", "live.com.mx", "hotmail.es", "outlook.es", "me.com", "prodigy.net.mx"];
 function distancia(a, b) {
@@ -41,7 +32,7 @@ export function sugerenciaCorreo(email) {
 }
 
 export default function Formulario() {
-  const [f, setF] = useState({ nombre: "", email: "", whatsapp: "", consent: false, novedades: false, ref_extra: "" });
+  const [f, setF] = useState({ nombre: "", email: "", consent: false, novedades: false, ref_extra: "" });
   const [errores, setErrores] = useState({});
   const [estado, setEstado] = useState("listo"); // listo | enviando | exito | duplicado | error
   const [msg, setMsg] = useState("");
@@ -68,7 +59,6 @@ export default function Formulario() {
     const e = {};
     if (f.nombre.trim().length < 2) e.nombre = "Escribe tu nombre, por favor.";
     if (!EMAIL_RE.test(f.email.trim())) e.email = "Revisa tu correo. Debe verse así: nombre@correo.com";
-    if (f.whatsapp.trim() && normalizaWhatsApp(f.whatsapp) === null) e.whatsapp = "Escribe los 10 números de tu celular, sin el +52.";
     if (!f.consent) e.consent = "Para avisarte necesitamos que aceptes el aviso de privacidad.";
     return e;
   }
@@ -88,7 +78,7 @@ export default function Formulario() {
       const r = await fetch("/api/lead", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...f, whatsapp: normalizaWhatsApp(f.whatsapp) || "", t: Date.now() - inicio.current, ...origen.current }),
+        body: JSON.stringify({ ...f, t: Date.now() - inicio.current, ...origen.current }),
       });
       const data = await r.json().catch(() => ({}));
       if (r.ok && data.status === "ok") {
@@ -156,15 +146,6 @@ export default function Formulario() {
         )}
       </div>
 
-      <div className="campo">
-        <label htmlFor="f-whatsapp">Tu WhatsApp <small>(opcional)</small></label>
-        <div className="tel">
-          <span className="lada" aria-hidden="true">+52</span>
-          <input id="f-whatsapp" type="tel" inputMode="numeric" autoComplete="tel-national" maxLength={16} value={f.whatsapp} onChange={set("whatsapp")} aria-invalid={!!errores.whatsapp} aria-describedby={errores.whatsapp ? "e-whatsapp" : "a-whatsapp"} placeholder="55 1234 5678" />
-        </div>
-        {errores.whatsapp ? <div className="err" id="e-whatsapp">{errores.whatsapp}</div> : <div className="ayuda" id="a-whatsapp">Solo lo usaremos para avisarte del lanzamiento.</div>}
-      </div>
-
       <div className="trampa" aria-hidden="true">
         <label htmlFor="f-ref-extra">Referencia interna</label>
         <input id="f-ref-extra" name="ref_extra" type="text" tabIndex={-1} autoComplete="off" data-lpignore="true" data-1p-ignore="true" value={f.ref_extra} onChange={set("ref_extra")} />
@@ -186,7 +167,7 @@ export default function Formulario() {
       </button>
 
       <p className="aviso-corto" id="aviso-corto">
-        Responsable: photopoema. Usamos tu nombre, correo y, si lo das, tu WhatsApp para avisarte del lanzamiento. Puedes darte de baja cuando quieras desde cualquier correo o en info@photopoema.com. <a href="/privacidad">Aviso de privacidad</a>.
+        Responsable: photopoema. Usamos tu nombre y tu correo para avisarte del lanzamiento. Puedes darte de baja cuando quieras desde cualquier correo o en info@photopoema.com. <a href="/privacidad">Aviso de privacidad</a>.
       </p>
     </form>
   );

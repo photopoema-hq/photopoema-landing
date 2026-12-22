@@ -29,8 +29,9 @@ export default function ComoFunciona() {
       </section>
       <section className="s-sec s-sec-angosta" style={{ paddingTop: 0 }}>
         <h2>Cómo producimos</h2>
-        <p>Producimos en lotes pequeños, con cupo limitado. No tenemos días de corte fijos: te avisamos por correo cuando tu pedido entra a producción. Si el lote está lleno, te avisamos y tu pedido entra al siguiente.</p>
-        <p>Cuando aprobamos tu diseño para producción, te confirmamos por correo o teléfono una fecha estimada de entrega. Es una estimación, no una promesa.</p>
+        <p>Producimos con cupo limitado. Te avisamos por correo cuando tu pedido entra a producción y cuando tu pieza está lista.</p>
+        <p>Cuando tu pieza está lista, te escribimos para acordar contigo el día y la ventana horaria de entrega.</p>
+        <p>Puedes cancelar y te reembolsamos el 100 % dentro de las 24 horas siguientes al pago, o antes de que tu pedido entre a producción, lo que ocurra primero. Los detalles están en <a href="/garantia">Garantía</a>.</p>
         <p>Las medidas están en pulgadas.</p>
         <p style={{ marginTop: 18 }}><a href={CTA.href} className="s-btn">{CTA.texto}</a></p>
       </section>

@@ -21,6 +21,7 @@ export default function Contacto() {
             <h2>Teléfono</h2>
             <p><a href={TEL_HREF}>Llamar al {TELEFONO}</a></p>
             {HORARIO ? <p className="s-carta-nota">Atención personalizada: {HORARIO}.</p> : null}
+            <p className="s-carta-nota">Puedes hacer tu pedido en el sitio a cualquier hora, todos los días.</p>
           </div>
         ) : null}
       </div>

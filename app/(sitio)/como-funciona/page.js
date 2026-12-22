@@ -1,4 +1,13 @@
+import Texto from "../Texto";
 import { CTA } from "../config";
+import { SECCIONES as ENVIOS } from "../envios/texto";
+import { SECCIONES as GARANTIA } from "../garantia/texto";
+
+// Mismas frases que Envíos y Garantía: se toman de ahí para que nunca digan algo distinto.
+const PRODUCCION = [
+  ...ENVIOS.filter((s) => ["Cómo producimos", "Plazo de entrega"].includes(s.t)),
+  ...GARANTIA.filter((s) => s.t === "Antes de producción"),
+];
 
 export const metadata = {
   title: "Cómo funciona · photopoema",
@@ -28,9 +37,7 @@ export default function ComoFunciona() {
         <p style={{ marginTop: 18 }}>La entrega depende de tu código postal: <a href="/envios">mira Envíos y entrega</a>.</p>
       </section>
       <section className="s-sec s-sec-angosta" style={{ paddingTop: 0 }}>
-        <h2>Cómo producimos</h2>
-        <p>Producimos en lotes pequeños, con cupo limitado. No tenemos días de corte fijos: te avisamos por correo cuando tu pedido entra a producción. Si el lote está lleno, te avisamos y tu pedido entra al siguiente.</p>
-        <p>Cuando aprobamos tu diseño para producción, te confirmamos por correo o teléfono una fecha estimada de entrega. Es una estimación, no una promesa.</p>
+        <Texto secciones={PRODUCCION} />
         <p>Las medidas están en pulgadas.</p>
         <p style={{ marginTop: 18 }}><a href={CTA.href} className="s-btn">{CTA.texto}</a></p>
       </section>

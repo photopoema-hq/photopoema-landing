@@ -16,13 +16,13 @@ export default function Contacto() {
       <FormularioContacto />
       <div className="s-cartas">
         <div className="s-carta"><h2>Correo</h2><p><a href="mailto:info@photopoema.com">info@photopoema.com</a></p></div>
-        {TELEFONO ? (
-          <div className="s-carta">
-            <h2>Teléfono</h2>
-            <p><a href={TEL_HREF}>Llamar al {TELEFONO}</a></p>
-            {HORARIO ? <p className="s-carta-nota">Atención personalizada: {HORARIO}.</p> : null}
-          </div>
-        ) : null}
+        {/* Sin teléfono se oculta solo el teléfono; el horario y la frase de pedidos se quedan. */}
+        <div className="s-carta">
+          <h2>{TELEFONO ? "Teléfono" : "Atención"}</h2>
+          {TELEFONO ? <p><a href={TEL_HREF}>Llamar al {TELEFONO}</a></p> : null}
+          {HORARIO ? <p className="s-carta-nota">Atención personalizada: {HORARIO}.</p> : null}
+          <p className="s-carta-nota">Puedes hacer tu pedido en el sitio a cualquier hora, todos los días.</p>
+        </div>
       </div>
     </section>
   );

@@ -1,8 +1,8 @@
-// Texto final de A-027 (21-dic-2026). Datos del proveedor: {{VARIABLE}}, se sustituyen al mostrar (ver ../Texto.js).
-// Aprobado por Vladimir el 21-dic-2026. Si falta un dato del proveedor, la página muestra "en revisión" en lugar del texto.
-export const APROBADO = true;
+// Texto final de A-027 (22-dic-2026) y A-031 v2 (cupones). Datos del proveedor: {{VARIABLE}}, se sustituyen al mostrar (ver ../Texto.js).
+// APROBADO solo en la vista previa hasta que 1.2 confirme la cláusula 2 de cupones. Si falta un dato del proveedor, la página muestra "en revisión" en lugar del texto.
+export const APROBADO = process.env.VERCEL_ENV === "preview";
 export const TITULO = "Términos y Condiciones de photopoema";
-export const VERSION = "Versión 1.0 · Última actualización: 21 de diciembre de 2026";
+export const VERSION = "Versión 1.2 · Última actualización: 22 de diciembre de 2026";
 
 export const SECCIONES = [
   {
@@ -33,7 +33,7 @@ export const SECCIONES = [
           "Revisas la vista previa. Tú eres responsable de revisar ortografía, nombres, fechas, recorte y calidad de la imagen. Si la resolución es baja te lo advertimos, pero la decisión de continuar es tuya.",
           "Marcas las casillas de declaración y de aceptación (ver cláusula 8) y pagas.",
           "Te enviamos un correo de confirmación. El contrato queda celebrado cuando recibes esa confirmación y se acredita el pago.",
-          "Cuando aprobamos tu diseño para producción, te confirmamos por correo o teléfono la fecha estimada de entrega."
+          "Te avisamos por correo cuando tu pedido entra a producción y cuando está listo para entregarse."
         ]
       }
     ]
@@ -53,6 +53,41 @@ export const SECCIONES = [
     ]
   },
   {
+    "t": "4 bis. Cupones y promociones",
+    "b": [
+      {
+        "p": "**1. Qué es.** Un cupón es un código que te da un porcentaje de descuento sobre el precio de las piezas de tu pedido, con IVA incluido. No aplica al cargo de entrega."
+      },
+      {
+        "p": "**2. Es personal.** Te lo damos a ti y se vincula a tu correo o contacto. Si se intenta usar desde otra cuenta o se comparte públicamente, photopoema puede no aceptarlo."
+      },
+      {
+        "p": "**3. Un solo uso.** Cada código se usa una sola vez, en un solo pedido. Solo puedes usar un cupón por pedido, y no se combina con otros cupones ni promociones."
+      },
+      {
+        "p": "**4. Vigencia.** Funciona hasta la fecha que te indicamos cuando recibes el código. El código de lanzamiento vale hasta el 28 de febrero de 2027, inclusive. Pasada la fecha, ya no se acepta. Se aplica al pagar; no se puede aplicar a un pedido ya pagado."
+      },
+      {
+        "p": "**5. Sin valor en dinero.** No se canjea por dinero ni por otros productos o servicios."
+      },
+      {
+        "p": "**6. Lo ves antes de pagar.** El resumen de tu pedido muestra el precio, el descuento y el total a pagar antes de que pagues."
+      },
+      {
+        "p": "**7. Tus derechos no cambian.** Con cupón, la garantía, el plazo de entrega, la cancelación, el reembolso por retraso y la revocación funcionan igual. Cuando te toque un reembolso, te devolvemos lo que efectivamente pagaste, ya con el descuento. Los porcentajes de reembolso por retraso se calculan sobre lo que pagaste por la pieza."
+      },
+      {
+        "p": "**8. Si el pedido se cancela o se reembolsa.** El cupón ya usado no se repone, salvo que la cancelación o el reembolso se deba a un retraso o error de photopoema; en ese caso te damos un cupón equivalente con vigencia nueva."
+      },
+      {
+        "p": "**9. Factura.** El CFDI se emite por el monto que pagaste."
+      },
+      {
+        "p": "**10. Respeto de la promoción.** Un cupón se respeta en las condiciones con que te lo dimos. Solo podemos desactivar un código sin usar si detectamos uso indebido (por ejemplo, intentos de adivinar códigos) o un error técnico evidente de sistema al generarlo (por ejemplo, un porcentaje o vigencia manifiestamente equivocados). En caso de error técnico nuestro, te avisaremos por el mismo medio y te enviaremos un nuevo código corregido con las condiciones reales ofrecidas."
+      }
+    ]
+  },
+  {
     "t": "5. Pago y factura",
     "b": [
       {
@@ -65,10 +100,10 @@ export const SECCIONES = [
     "b": [
       {
         "ul": [
-          "**Producción por lotes.** Producimos en lotes pequeños, con cupo limitado. No tenemos días de corte fijos: te avisamos por correo cuando tu pedido entra a producción. Si el lote está lleno, te avisamos y tu pedido entra al siguiente.",
-          "**Fecha estimada de entrega.** El sitio no te promete una fecha de entrega al pagar. Cuando aprobamos tu diseño para producción, te confirmamos por correo o teléfono una fecha estimada de entrega. Es una estimación, no una promesa. Si hay retraso, aplica lo que dice la cláusula 7.6. Cuando tu pieza esté lista acordamos contigo el día y la ventana horaria de entrega.",
-          "**Aviso de temporada.** Los pedidos del lote 1 no tienen garantía de entrega antes del 25 de diciembre. Lo mismo aplica a cualquier pedido hecho en diciembre de 2026.",
-          "**Entrega en persona (solo a la puerta).** Acordamos contigo un día y una ventana horaria de 3 horas por teléfono o correo. Esperamos 15 minutos en el domicilio. Hacemos hasta dos intentos de entrega sin costo; si por causa tuya no logramos entregar, acordamos contigo una nueva fecha, sin costo en esta etapa de lanzamiento. Entregamos a la puerta del domicilio indicado, no dentro de inmuebles. Entrega a un tercero solo si lo autorizas por escrito antes. Como prueba de entrega te pedimos que firmes una hoja de entrega o, en su lugar, tomamos una foto de la pieza entregada (sin rostros ni fachada). Te invitamos a revisar la pieza en ese momento.",
+          "**Producción.** Producimos cada pedido bajo demanda, en cantidades pequeñas. Te avisamos por correo cuando tu pedido entra a producción.",
+          "**Plazo de entrega.** El sitio no te promete un día de entrega. Tu pedido debe estar listo para entregarse a más tardar 10 días hábiles después de que se acredite tu pago. No cuentan los días en que esperamos algo de ti, por ejemplo que corrijas tu foto o confirmes tu dirección. Cuando tu pieza esté lista, acordamos contigo por correo el día y la ventana horaria de entrega. Si nos pasamos del plazo, aplica la cláusula 7.6.",
+          "**Aviso de temporada.** Los pedidos hechos en diciembre de 2026 no tienen garantía de entrega antes del 25 de diciembre.",
+          "**Entrega en persona (solo a la puerta).** Acordamos contigo por correo un día y una ventana horaria de 3 horas. Esperamos 15 minutos en el domicilio. Hacemos hasta dos intentos de entrega sin costo; si por causa tuya no logramos entregar, acordamos contigo una nueva fecha, sin costo en esta etapa de lanzamiento. Entregamos a la puerta del domicilio indicado, no dentro de inmuebles. Entrega a un tercero solo si lo autorizas por escrito antes. Como prueba de entrega te pedimos que firmes una hoja de entrega o, en su lugar, tomamos una foto de la pieza entregada (sin rostros ni fachada). Te invitamos a revisar la pieza en ese momento.",
           "Debes dar una dirección correcta y completa.",
           "El riesgo del producto pasa a ti cuando lo recibes y lo revisas en la dirección indicada. Antes de ese momento, la reposición de una pieza dañada es responsabilidad de photopoema."
         ]
@@ -94,7 +129,7 @@ export const SECCIONES = [
         "p": "**7.5 Errores tuyos.** No reponemos por errores que aprobaste en la vista previa (ortografía, nombres, recorte, baja resolución advertida). Si lo reclamas, te mostramos la constancia de tu aprobación (casilla marcada, fecha y hora, y versión de los textos)."
       },
       {
-        "p": "**7.6 Retraso.** La fecha de entrega que te confirmamos al aprobar tu diseño es estimada. Si pasan más de 5 días hábiles después de esa fecha (o del último día de la ventana que te confirmamos) y decides quedarte con tu pieza, puedes pedirnos por correo a info@photopoema.com el reembolso del 50 % del precio de la pieza que pagaste, sin incluir el costo de envío. Si pasan más de 10 días hábiles sin entregártela, puedes cancelar y te reembolsamos el 100 % de lo que pagaste, incluido el envío. Los retrasos de los talleres de impresión y enmarcado que participan en tu pedido cuentan como retrasos de photopoema para esta cláusula. Lo anterior no aplica si el retraso se debe a ti (dirección incorrecta, no recibes la pieza o pides cambiar la fecha de entrega)."
+        "p": "**7.6 Retraso.** Tu pedido debe estar listo para entregarse a más tardar 10 días hábiles después de que se acredite tu pago (el \"plazo de entrega\"). No cuentan los días en que esperamos algo de ti, por ejemplo que corrijas tu foto o confirmes tu dirección. Si pasan más de 5 días hábiles después del plazo de entrega (es decir, más de 15 días hábiles desde que se acreditó tu pago) y decides quedarte con tu pieza, puedes pedirnos por correo a info@photopoema.com el reembolso del 50 % del precio de la pieza que pagaste, sin incluir el costo de envío. Si pasan más de 10 días hábiles después del plazo de entrega (es decir, más de 20 desde tu pago) sin entregártela, puedes cancelar y te reembolsamos el 100 % de lo que pagaste, incluido el envío. Los retrasos de los talleres de impresión y enmarcado que participan en tu pedido cuentan como retrasos de photopoema para esta cláusula. Lo anterior no aplica si el retraso se debe a ti (dirección incorrecta, no recibes la pieza o pides cambiar la fecha de entrega)."
       },
       {
         "p": "**7.7 Reembolsos.** Se hacen al mismo medio de pago, máximo 20 días hábiles después de aprobarlos; el banco puede tardar más en reflejarlo. photopoema absorbe la comisión del procesador de pagos."

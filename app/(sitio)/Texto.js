@@ -1,4 +1,5 @@
 import { DATOS_LEGALES } from "../../brand/proveedor";
+import { TIENDA } from "../../lib/tienda";
 
 // Pinta los textos de cada texto.js. Bloques: { p } | { h3 } | { ul } | { ol } | { letras } | { tabla: { cab, filas } }.
 // Se interpretan **negritas** y se enlazan el correo y las páginas citadas.
@@ -18,8 +19,8 @@ export function rellena(texto) {
 
 const ENLACES = {
   "info@photopoema.com": "mailto:info@photopoema.com",
-  "photopoema.com/privacidad": "/privacidad",
-  "página de Garantía": "/garantia",
+  "photopoema.com/privacidad": `${TIENDA}/privacidad`,
+  "página de Garantía": `${TIENDA}/garantia`,
 };
 const RE_ENLACES = /(info@photopoema\.com|photopoema\.com\/privacidad|página de Garantía)/;
 

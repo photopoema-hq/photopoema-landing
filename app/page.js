@@ -1,6 +1,7 @@
 import Pluma from "./Pluma";
 import Formulario from "./Formulario";
 import Redes from "./Redes";
+import { TIENDA } from "../lib/tienda";
 
 export default function Home() {
   return (
@@ -30,7 +31,7 @@ export default function Home() {
           <p>
             © photopoema
             <br />
-            <a href="/privacidad">Aviso de privacidad</a> · Contacto: <a href="mailto:info@photopoema.com">info@photopoema.com</a>
+            <a href={`${TIENDA}/privacidad`}>Aviso de privacidad</a> · Contacto: <a href="mailto:info@photopoema.com">info@photopoema.com</a>
           </p>
         </footer>
       </main>

@@ -89,6 +89,11 @@ html { scroll-behavior: smooth; scroll-padding-top: 76px; }
 
 .s-nota-form { font-size: 14px !important; color: var(--s-suave); margin: 0 !important; }
 
+/* Vidrio antirreflejante en /como-funciona */
+.s-vidrio { margin: 32px auto 0; max-width: 960px; }
+.s-vidrio img { display: block; width: 100%; height: auto; border-radius: 24px; }
+.s-vidrio figcaption { margin-top: 10px; text-align: center; font-size: 14px; color: var(--s-suave); }
+
 /* Páginas legales (/terminos) */
 .s-legal h2 { font-size: 22px; margin: 30px 0 10px; }
 .s-legal h3 { margin: 22px 0 8px; }

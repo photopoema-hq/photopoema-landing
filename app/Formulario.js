@@ -168,6 +168,7 @@ export default function Formulario() {
       </button>
 
       <p className="aviso-corto" id="aviso-corto">
+        Responsable: photopoema.<br />
         Usamos tu nombre y tu correo para avisarte del lanzamiento de photopoema y, si marcas la casilla de novedades, también para enviarte novedades y promociones por correo. Puedes pedir la baja cuando quieras. Más en el <a href={`${TIENDA}/privacidad`}>aviso de privacidad</a>.
       </p>
     </form>

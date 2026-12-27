@@ -1,4 +1,5 @@
 import { CTA } from "../config";
+import { TIENDA } from "../../../lib/tienda";
 
 export const metadata = {
   title: "Cómo funciona · photopoema",
@@ -25,12 +26,17 @@ export default function ComoFunciona() {
       <section className="s-sec" style={{ paddingTop: 0 }}>
         <h2 className="s-solo-lector">Los cinco pasos</h2>
         <ol className="s-pasos">{PASOS.map(([t, d]) => (<li key={t}><h3>{t}</h3><p>{d}</p></li>))}</ol>
-        <p style={{ marginTop: 18 }}>La entrega depende de tu código postal: <a href="/envios">mira Envíos y entrega</a>.</p>
+        <figure className="s-vidrio">
+          <picture>
+            <source media="(max-width: 700px)" srcSet="/vidrio/vidrio-antes-despues-movil.webp" width="1080" height="1649" />
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/vidrio/vidrio-antes-despues-escritorio.webp" width="1920" height="1080" loading="lazy" alt="Vidrio antirreflejante" />
+          </picture>
+          <figcaption>Vidrio antirreflejante</figcaption>
+        </figure>
       </section>
       <section className="s-sec s-sec-angosta" style={{ paddingTop: 0 }}>
-        <h2>Cómo producimos</h2>
-        <p>Producimos en lotes pequeños, con cupo limitado. No tenemos días de corte fijos: te avisamos por correo cuando tu pedido entra a producción. Si el lote está lleno, te avisamos y tu pedido entra al siguiente.</p>
-        <p>Cuando aprobamos tu diseño para producción, te confirmamos por correo o teléfono una fecha estimada de entrega. Es una estimación, no una promesa.</p>
+        <p>Las zonas y el costo de entrega están en <a href={`${TIENDA}/envios`}>Envíos y entrega</a>; los cambios y reembolsos, en <a href={`${TIENDA}/garantia`}>Garantía</a>.</p>
         <p>Las medidas están en pulgadas.</p>
         <p style={{ marginTop: 18 }}><a href={CTA.href} className="s-btn">{CTA.texto}</a></p>
       </section>

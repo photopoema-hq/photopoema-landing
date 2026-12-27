@@ -1,3 +1,4 @@
+import { TIENDA } from "../../lib/tienda";
 import Pluma from "../Pluma";
 
 export const metadata = {
@@ -6,7 +7,7 @@ export const metadata = {
   alternates: { canonical: "/video" },
 };
 
-// Página del video de invitación (enlazada desde el correo y WhatsApp). MP4 alojado en photopoema.com.
+// Página del video de invitación (enlazada desde el correo). MP4 alojado en photopoema.com.
 // El botón lleva al registro conservando los UTM que traiga la visita.
 const PERMITIDOS = ["utm_source", "utm_medium", "utm_campaign", "utm_content"];
 const DEFECTO = { utm_source: "encuesta", utm_medium: "video", utm_campaign: "video_vladimir" };
@@ -38,7 +39,7 @@ export default async function Video({ searchParams }) {
       <a href={`/?${q.toString()}`} className="enviar-link" style={{ display: "inline-block", marginTop: 12, fontWeight: 700, fontSize: 17, color: "#fff", textDecoration: "none", borderRadius: 999, padding: "14px 44px", background: "linear-gradient(90deg, #2E0466, #9A0A73 55%, #F60E7E)", boxShadow: "0 10px 24px -10px rgba(246,14,126,.55)" }}>
         Quiero saberlo
       </a>
-      <p className="aviso-corto" style={{ marginTop: 22 }}><a href="/privacidad">Aviso de privacidad</a></p>
+      <p className="aviso-corto" style={{ marginTop: 22 }}><a href={`${TIENDA}/privacidad`}>Aviso de privacidad</a></p>
     </main>
   );
 }

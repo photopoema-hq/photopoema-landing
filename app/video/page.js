@@ -7,7 +7,7 @@ export const metadata = {
   alternates: { canonical: "/video" },
 };
 
-// Página del video de invitación (enlazada desde el correo y WhatsApp). MP4 alojado en photopoema.com.
+// Página del video de invitación (enlazada desde el correo). MP4 alojado en photopoema.com.
 // El botón lleva al registro conservando los UTM que traiga la visita.
 const PERMITIDOS = ["utm_source", "utm_medium", "utm_campaign", "utm_content"];
 const DEFECTO = { utm_source: "encuesta", utm_medium: "video", utm_campaign: "video_vladimir" };
